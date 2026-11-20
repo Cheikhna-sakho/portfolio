@@ -35,7 +35,10 @@ export function proxy(request: NextRequest) {
       return NextResponse.rewrite(url);
     }
     // Wrong-locale segment (e.g. /fr/projects): redirect to the canonical one.
-    if (locales.some((l) => names[l] === second)) {
+    // Generated metadata files (social preview images) are referenced by their
+    // file-system path, so they are served as is instead of redirected.
+    const isMetadataFile = rest.at(-1) === "opengraph-image";
+    if (!isMetadataFile && locales.some((l) => names[l] === second)) {
       const url = request.nextUrl.clone();
       url.pathname = `/${first}/${names[first]}${tail}`;
       return NextResponse.redirect(url, 308);

@@ -155,7 +155,8 @@
     gap: 48px;
     min-height: min(560px, calc(100svh - 180px));
     align-content: center;
-    margin-bottom: 18vh;
+    /* Room to read a card in full before the next one slides over it. */
+    margin-bottom: 55vh;
     box-shadow: 0 -18px 50px -30px color-mix(in srgb, var(--ink) 45%, transparent);
   }
   .card:last-child {
@@ -168,4 +169,41 @@
 
 .titleText {
   display: inline-block;
+}
+
+.cardFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+/* Sits above the card-wide link overlay so these stay independently clickable. */
+.external {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.external a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.external a:hover {
+  background: var(--ink);
+  color: var(--paper);
 }

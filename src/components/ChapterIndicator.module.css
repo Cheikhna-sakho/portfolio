@@ -2,14 +2,19 @@
   display: none;
 }
 
-@media (min-width: 1000px) {
+/*
+ * Lives in the page gutter, so it only shows where the gutter is wide enough
+ * not to cover content: compact (number + bar) first, with its label on very
+ * wide screens.
+ */
+@media (min-width: 1400px) {
   .indicator {
     position: fixed;
     left: 24px;
     bottom: 24px;
     z-index: 40;
     display: grid;
-    grid-template-columns: auto auto;
+    grid-template-columns: auto;
     gap: 6px 12px;
     align-items: center;
     padding: 10px 14px;
@@ -34,8 +39,18 @@
 }
 
 .label {
+  display: none;
   color: var(--signal-text);
   font-weight: 500;
+}
+
+@media (min-width: 1680px) {
+  .indicator {
+    grid-template-columns: auto auto;
+  }
+  .label {
+    display: inline;
+  }
 }
 
 .track {

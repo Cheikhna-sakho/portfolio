@@ -132,11 +132,11 @@ export function Globe({ label, routesLabel, cities, routes, fallbackRoute }: Pro
 
   return (
     <div className={styles.wrapper}>
-      <div className={styles.globe} data-ready={ready} role="img" aria-label={label}>
+      <div className={styles.globe} data-ready={ready}>
         {/* eslint-disable-next-line @next/next/no-img-element -- static SVG, no optimisation needed */}
         <img
           src="/globe.svg"
-          alt=""
+          alt={label}
           className={styles.fallback}
           width={400}
           height={400}

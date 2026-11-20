@@ -6,7 +6,7 @@ import styles from "./ChapterIndicator.module.css";
 type Chapter = { id: string; label: string };
 
 /**
- * Fixed tracking readout ("02 / 05 · Delivered") that follows the scroll,
+ * Fixed progress readout ("02 / 05 · Case studies") that follows the scroll,
  * like a parcel's live status. Purely visual: the header nav stays the
  * accessible way to move between sections.
  */

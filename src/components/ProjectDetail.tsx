@@ -17,7 +17,6 @@ export function ProjectDetail({ locale, dict, project, next }: Props) {
   const links = [
     { href: project.links.demo, label: dict.projects.demo, primary: true },
     { href: project.links.code, label: dict.projects.code, primary: false },
-    { href: project.links.codeSecondary, label: dict.projects.codeSecondary, primary: false },
   ].filter((link): link is { href: string; label: string; primary: boolean } => Boolean(link.href));
 
   const slip = [

@@ -16,7 +16,6 @@
     "close": "Close menu"
   },
   "hero": {
-    "trackingLabel": "Tracking no.",
     "statusLabel": "Status",
     "cta": "Get in touch",
     "cv": "Download CV",
@@ -25,15 +24,15 @@
     "routes": "Routes"
   },
   "journey": {
-    "kicker": "Shipment tracking",
+    "kicker": "Experience and education",
     "title": "Journey",
     "intro": "From my first delivered parcel to production: every stop along the way."
   },
   "projects": {
-    "kicker": "Delivered",
+    "kicker": "Case studies",
     "title": "Selected projects",
     "intro": "Real problems, solutions in production and measured numbers.",
-    "others": "Other shipments",
+    "others": "Other projects",
     "problem": "Problem",
     "solution": "Solution",
     "role": "My role",
@@ -41,9 +40,8 @@
     "stack": "Stack",
     "metrics": "Measured",
     "details": "Read the case study",
-    "demo": "Live demo",
+    "demo": "Live site",
     "code": "Code",
-    "codeSecondary": "Front-end code",
     "back": "All projects",
     "context": {
       "pro": "Work",
@@ -53,15 +51,15 @@
     "next": "Next project"
   },
   "skills": {
-    "kicker": "Package contents",
+    "kicker": "Tech stack",
     "title": "Skills"
   },
   "about": {
-    "kicker": "Sender",
+    "kicker": "Who I am",
     "title": "About"
   },
   "contact": {
-    "kicker": "Confirm receipt",
+    "kicker": "Contact",
     "title": "Let's work together",
     "intro": "I'm looking for a full-time role and I'm available now. Drop me a line.",
     "email": "Send an email",

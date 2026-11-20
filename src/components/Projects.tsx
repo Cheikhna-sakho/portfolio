@@ -12,6 +12,24 @@ import styles from "./Projects.module.css";
 
 type Props = { locale: Locale; dict: Dictionary; projects: Project[] };
 
+/** Live site and public code, clickable above the card-wide case-study link. */
+function ExternalLinks({ project, dict }: { project: Project; dict: Dictionary }) {
+  const links = [
+    { href: project.links.demo, label: dict.projects.demo },
+    { href: project.links.code, label: dict.projects.code },
+  ].filter((link): link is { href: string; label: string } => Boolean(link.href));
+  if (links.length === 0) return null;
+  return (
+    <span className={styles.external}>
+      {links.map((link) => (
+        <a key={link.href} href={link.href} target="_blank" rel="noopener">
+          {link.label} <span aria-hidden="true">↗</span>
+        </a>
+      ))}
+    </span>
+  );
+}
+
 export function Projects({ locale, dict, projects }: Props) {
   const featured = projects.filter((p) => p.featured);
   const others = projects.filter((p) => !p.featured);
@@ -53,9 +71,12 @@ export function Projects({ locale, dict, projects }: Props) {
                   <p className={styles.problem}>
                     <strong>{dict.projects.problem}.</strong> {t(project.problem, locale)}
                   </p>
-                  <span className={styles.more} aria-hidden="true">
-                    {dict.projects.details} <span className={styles.arrow}>→</span>
-                  </span>
+                  <div className={styles.cardFooter}>
+                    <span className={styles.more} aria-hidden="true">
+                      {dict.projects.details} <span className={styles.arrow}>→</span>
+                    </span>
+                    <ExternalLinks project={project} dict={dict} />
+                  </div>
                 </div>
                 <div className={styles.cardSide}>
                   <Metrics locale={locale} metrics={project.metrics} label={dict.projects.metrics} />
@@ -90,6 +111,7 @@ export function Projects({ locale, dict, projects }: Props) {
                   </h4>
                   <p>{t(project.tagline, locale)}</p>
                   <Stack items={project.stack.slice(0, 5)} label={dict.projects.stack} />
+                  <ExternalLinks project={project} dict={dict} />
                 </li>
               ))}
             </ul>

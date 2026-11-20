@@ -55,11 +55,9 @@
     "Docker"
   ],
   "links": {
-    "demo": null,
-    "code": null,
     "note": {
-      "fr": "Code hébergé sur le GitLab de l'école. Sur demande.",
-      "en": "Code hosted on the school's GitLab. Available on request."
+      "fr": "Code disponible sur demande.",
+      "en": "Code available on request."
     }
   }
 }

@@ -17,8 +17,7 @@ type Text = z.infer<typeof text>;
 
 // French typography: the space before : ; ! ? » and after « must not break,
 // or the punctuation can end up alone at the start of a line.
-const frenchSpacing = (text: string) =>
-  text.replace(/ ([:;!?»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+const frenchSpacing = (text: string) => text.replace(/ ([:;!?»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
 
 export const t = (value: Text, locale: Locale) => {
   const text = typeof value === "string" ? value : value[locale];
@@ -41,7 +40,6 @@ const profileSchema = z.object({
   showPhone: z.boolean(),
   links: z.object({ github: url, linkedin: url }),
   availability: z.object({ date: z.string(), label: text, detail: text }),
-  tracking: z.string(),
   headline: text,
   intro: text,
   heroMetrics: z.array(z.object({ value: text, label: text })),
@@ -78,7 +76,7 @@ const projectSchema = z.object({
   highlights: textList,
   metrics: z.array(z.object({ value: text, label: text })).default([]),
   stack: z.array(z.string()),
-  links: z.object({ demo: url, code: url, codeSecondary: url, note: text.optional() }).default({}),
+  links: z.object({ demo: url, code: url, note: text.optional() }).default({}),
 });
 
 const globeSchema = z.object({

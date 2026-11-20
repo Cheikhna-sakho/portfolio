@@ -31,10 +31,6 @@ export function Hero({ locale, dict, profile }: Props) {
           <div className={`fade-load ${styles.label}`} style={delay(0)}>
             <dl className={styles.tracking}>
               <div>
-                <dt>{dict.hero.trackingLabel}</dt>
-                <dd className="mono">{profile.tracking}</dd>
-              </div>
-              <div>
                 <dt>{dict.hero.statusLabel}</dt>
                 <dd className={styles.status}>
                   <span className={styles.pulse} aria-hidden="true" />

@@ -2,8 +2,8 @@
   {
     "id": "pickup",
     "status": {
-      "fr": "Pris en charge",
-      "en": "Picked up"
+      "fr": "Débuts",
+      "en": "First steps"
     },
     "period": "2020 – 2022",
     "kind": "work",
@@ -22,8 +22,8 @@
   {
     "id": "transit",
     "status": {
-      "fr": "En transit",
-      "en": "In transit"
+      "fr": "Formation",
+      "en": "Education"
     },
     "period": "2021 – 2023",
     "kind": "education",
@@ -42,8 +42,8 @@
   {
     "id": "holis",
     "status": {
-      "fr": "En production",
-      "en": "In production"
+      "fr": "Expérience",
+      "en": "Experience"
     },
     "period": {
       "fr": "Janv. 2023 – aujourd'hui",
@@ -83,8 +83,8 @@
   {
     "id": "etna",
     "status": {
-      "fr": "Contrôle qualité",
-      "en": "Quality check"
+      "fr": "Formation",
+      "en": "Education"
     },
     "period": "2023 – 2026",
     "kind": "education",
@@ -103,8 +103,8 @@
   {
     "id": "next",
     "status": {
-      "fr": "En cours de livraison",
-      "en": "Out for delivery"
+      "fr": "Aujourd'hui",
+      "en": "Today"
     },
     "period": {
       "fr": "Maintenant",

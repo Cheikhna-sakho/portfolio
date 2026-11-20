@@ -84,6 +84,9 @@
   "links": {
     "demo": "https://gp-connect-gamma.vercel.app",
     "code": "https://github.com/Cheikhna-sakho/gp-connect-server",
-    "codeSecondary": "https://github.com/Cheikhna-sakho/gp-connect"
+    "note": {
+      "fr": "Le dépôt du front est privé ; le code de l'API est public.",
+      "en": "The front-end repository is private; the API code is public."
+    }
   }
 }
