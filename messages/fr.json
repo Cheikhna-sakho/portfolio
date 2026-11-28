@@ -48,7 +48,10 @@
       "personal": "Perso",
       "school": "École"
     },
-    "next": "Projet suivant"
+    "next": "Projet suivant",
+    "gallery": "Écrans",
+    "mockup": "Maquette",
+    "openImage": "Ouvrir en grand"
   },
   "skills": {
     "kicker": "Stack technique",

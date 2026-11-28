@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { ViewTransition } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import { localizedPath } from "@/i18n/config";
@@ -79,6 +80,38 @@ export function ProjectDetail({ locale, dict, project, next }: Props) {
           ))}
         </ol>
       </section>
+
+      {project.gallery.length > 0 && (
+        <section className={`container ${styles.block}`} aria-labelledby="gallery">
+          <h2 id="gallery" className={styles.subtitle} data-reveal="">
+            {dict.projects.gallery}
+          </h2>
+          <div className={styles.gallery}>
+            {project.gallery.map((shot) => (
+              <figure key={shot.src} className={styles.shot} data-reveal="">
+                <a
+                  href={shot.src}
+                  target="_blank"
+                  rel="noopener"
+                  aria-label={`${dict.projects.openImage}, ${t(shot.alt, locale)}`}
+                >
+                  <Image
+                    src={shot.src}
+                    width={shot.width}
+                    height={shot.height}
+                    alt={t(shot.alt, locale)}
+                    sizes="(min-width: 1200px) 1120px, 100vw"
+                  />
+                </a>
+                <figcaption>
+                  {shot.mockup && <span className={`mono ${styles.mockup}`}>{dict.projects.mockup}</span>}
+                  {t(shot.caption, locale)}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
 
       {project.highlights.length > 0 && (
         <section className={`container ${styles.block}`} aria-labelledby="highlights">

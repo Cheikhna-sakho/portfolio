@@ -4,7 +4,10 @@
   "featured": true,
   "context": "personal",
   "year": "2026",
-  "title": { "fr": "Moteur d'arguments", "en": "Argument Engine" },
+  "title": {
+    "fr": "Moteur d'arguments",
+    "en": "Argument Engine"
+  },
   "tagline": {
     "fr": "Un assistant de débat basé sur des LLM, qui juge la solidité d'un raisonnement sans prendre parti.",
     "en": "An LLM-based debate assistant that judges how sound a line of reasoning is, without taking sides."
@@ -14,8 +17,8 @@
     "en": "Left free in a debate, an LLM drifts: it takes sides, asks three questions at once and forgets what was conceded earlier. And without measurement, there is no way to tell whether a new prompt version is better or worse."
   },
   "solution": {
-    "fr": "Le LLM propose, le code dispose. Chaque réponse est validée par des schémas Zod, et les transitions de la conversation par des règles codées. Les prémisses accordées forment un graphe de cohérence qui détecte les contradictions. Des conversations pièges sont rejouées sur le vrai code de l'API et notées par des contrôles automatiques et un LLM juge. Chaque piège existe des deux côtés du débat, pour mesurer la neutralité.",
-    "en": "The LLM proposes, the code decides. Every response is validated by Zod schemas, and conversation transitions by coded rules. Conceded premises form a coherence graph that detects contradictions. Trap conversations are replayed against the real API code and scored by automated checks and an LLM judge. Every trap exists on both sides of the debate, to measure neutrality."
+    "fr": "Le LLM propose, le code dispose. Chaque réponse est validée par des schémas Zod, et les transitions de la conversation par des règles codées. Les prémisses accordées forment un graphe de cohérence qui détecte contradictions et raisonnements circulaires. Un lien logique n'est retenu que si la personne l'a vraiment exprimé, vérifié par un lexique versionné de connecteurs (« donc », « puisque »…) et non par le modèle. Des conversations pièges sont rejouées sur le vrai code de l'API et notées par des contrôles automatiques et un LLM juge, chaque piège existant des deux côtés du débat pour mesurer la neutralité.",
+    "en": "The LLM proposes, the code decides. Every response is validated by Zod schemas, and conversation transitions by coded rules. Conceded premises form a coherence graph that detects contradictions and circular reasoning. A logical link is kept only if the person actually stated it, checked against a versioned lexicon of connectives (\"therefore\", \"since\"…) rather than by the model. Trap conversations are replayed against the real API code and scored by automated checks and an LLM judge, each trap existing on both sides of the debate to measure neutrality."
   },
   "role": {
     "fr": "Projet personnel, conçu et développé seul. En cours.",
@@ -23,12 +26,16 @@
   },
   "highlights": [
     {
-      "fr": "Abstraction de fournisseur LLM avec deux implémentations : Anthropic et Azure OpenAI.",
-      "en": "LLM provider abstraction with two implementations: Anthropic and Azure OpenAI."
+      "fr": "Journal de décisions : chaque changement de prompt ou de règle part d'un run d'évaluation, avec ce qui a été observé et pourquoi.",
+      "en": "Decision log: every prompt or rule change starts from an eval run, recording what was observed and why."
     },
     {
-      "fr": "Prompts versionnés, comparés sur la même suite d'évaluations.",
-      "en": "Versioned prompts, compared on the same eval suite."
+      "fr": "Une propriété vérifiable par le code (une seule question par message, par exemple) est contrôlée par le code, pas par le LLM juge.",
+      "en": "A property code can check (one question per message, for instance) is checked by code, not by the LLM judge."
+    },
+    {
+      "fr": "Abstraction de fournisseur LLM avec deux implémentations : Anthropic et Azure OpenAI.",
+      "en": "LLM provider abstraction with two implementations: Anthropic and Azure OpenAI."
     },
     {
       "fr": "Monorepo pnpm : API NestJS, front Next.js et types partagés entre les deux.",
@@ -36,11 +43,62 @@
     }
   ],
   "metrics": [
-    { "value": "2", "label": { "fr": "fournisseurs LLM", "en": "LLM providers" } },
-    { "value": "9", "label": { "fr": "scénarios d'évaluation", "en": "eval scenarios" } }
+    {
+      "value": "20",
+      "label": {
+        "fr": "scénarios d'évaluation rejoués",
+        "en": "replayed eval scenarios"
+      }
+    },
+    {
+      "value": "2",
+      "label": {
+        "fr": "fournisseurs LLM",
+        "en": "LLM providers"
+      }
+    }
   ],
-  "stack": ["NestJS", "Next.js", "Prisma", "PostgreSQL", "Zod", "Anthropic API", "Azure OpenAI", "Jest"],
+  "stack": [
+    "NestJS",
+    "Next.js",
+    "Prisma",
+    "PostgreSQL",
+    "Zod",
+    "Anthropic API",
+    "Azure OpenAI",
+    "Jest"
+  ],
   "links": {
-    "note": { "fr": "Code privé, présentation possible en entretien.", "en": "Private code, happy to walk through it in an interview." }
-  }
+    "code": "https://github.com/Cheikhna-sakho/argument_driver"
+  },
+  "gallery": [
+    {
+      "src": "/projects/argument-engine/conversation.png",
+      "width": 1440,
+      "height": 1180,
+      "alt": {
+        "fr": "Écran de conversation : l'examinateur soumet une prémisse, à droite le registre des prémisses acceptées, rejetées ou en attente",
+        "en": "Conversation screen: the examiner submits a premise; on the right, the registry of accepted, rejected and pending premises"
+      },
+      "caption": {
+        "fr": "Conversation : une prémisse à la fois, et le registre de ce qui a été admis.",
+        "en": "Conversation: one premise at a time, and the registry of what has been conceded."
+      },
+      "mockup": true
+    },
+    {
+      "src": "/projects/argument-engine/bilan.png",
+      "width": 1440,
+      "height": 1339,
+      "alt": {
+        "fr": "Bilan de cohérence : prémisses soutenues, conclusion non établie, prémisse cachée et contradiction résolue",
+        "en": "Coherence report: premises held, conclusion not established, hidden premise and resolved contradiction"
+      },
+      "caption": {
+        "fr": "Bilan de cohérence : ce qui tient ensemble, ce qui n'est pas établi et pourquoi.",
+        "en": "Coherence report: what holds together, what isn't established and why."
+      },
+      "mockup": true
+    }
+  ]
 }

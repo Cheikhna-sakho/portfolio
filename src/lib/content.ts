@@ -77,6 +77,19 @@ const projectSchema = z.object({
   metrics: z.array(z.object({ value: text, label: text })).default([]),
   stack: z.array(z.string()),
   links: z.object({ demo: url, code: url, note: text.optional() }).default({}),
+  /** Screens shown on the case-study page; `mockup` marks design mock-ups, not app screenshots. */
+  gallery: z
+    .array(
+      z.object({
+        src: z.string(),
+        width: z.number(),
+        height: z.number(),
+        alt: text,
+        caption: text,
+        mockup: z.boolean().default(false),
+      }),
+    )
+    .default([]),
 });
 
 const globeSchema = z.object({

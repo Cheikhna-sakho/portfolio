@@ -17,25 +17,25 @@
     "en": "Sorting email by hand doesn't scale across several mailboxes. And a classifier that is confidently wrong is worse than no sorting at all: before letting the app file on its own, you need to know when it is right."
   },
   "solution": {
-    "fr": "Avant de coder le moteur, j'ai construit un banc d'évaluation reproductible sur deux boîtes publiques du corpus Enron (777 mails de test) : ordre chronologique, classe « sans dossier », seuils choisis sur un jeu de validation, intervalles de confiance. Le vote des 5 mails passés les plus proches (embeddings) l'emporte sur un classifieur zero-shot et sur un LLM, et ces deux derniers se montrent trop sûrs d'eux. L'app mesurera donc sa fiabilité étiquette par étiquette avant de ranger seule.",
-    "en": "Before coding the engine, I built a reproducible eval bench on two public mailboxes from the Enron corpus (777 test mails): chronological order, a no-folder class, thresholds chosen on a validation split, confidence intervals. A vote of the 5 closest past mails (embeddings) beats a zero-shot classifier and an LLM, both of which turn out overconfident. So the app will measure its reliability label by label before filing on its own."
+    "fr": "Avant de coder le moteur, j'ai construit un banc d'évaluation reproductible sur deux boîtes publiques du corpus Enron (777 mails de test) : ordre chronologique, classe « sans dossier », seuils choisis sur un jeu de validation, intervalles de confiance. Le vote des 5 mails passés les plus proches (embeddings) l'emporte sur un classifieur zero-shot et sur un LLM, trop sûrs d'eux. Le moteur passe d'abord par des sources sans modèle (fil de discussion, règles par contact, table des services, en-tête de désinscription), puis par cet historique, et un label ne range seul qu'après avoir fait ses preuves.",
+    "en": "Before coding the engine, I built a reproducible eval bench on two public mailboxes from the Enron corpus (777 test mails): chronological order, a no-folder class, thresholds chosen on a validation split, confidence intervals. A vote of the 5 closest past mails (embeddings) beats a zero-shot classifier and an LLM, both overconfident. The engine first goes through model-free sources (thread, contact rules, a table of known services, the unsubscribe header), then this history, and a label only files on its own once it has proven itself."
   },
   "role": {
-    "fr": "Projet personnel, conçu et développé seul. En cours : synchronisation IMAP, API et écrans faits ; le moteur de tri est en développement.",
-    "en": "Personal project, designed and built alone. Ongoing: IMAP sync, API and screens are done; the sorting engine is in progress."
+    "fr": "Projet personnel, conçu et développé seul. En cours : synchronisation IMAP, moteur de tri et écrans principaux faits.",
+    "en": "Personal project, designed and built alone. Ongoing: IMAP sync, sorting engine and main screens are done."
   },
   "highlights": [
+    {
+      "fr": "Embeddings locaux comparés à mistral-embed : moins précis, mais rien ne quitte l'ordinateur. Le choix est laissé à l'utilisateur.",
+      "en": "Local embedding models compared with mistral-embed: less accurate, but nothing leaves the computer. The user gets to choose."
+    },
     {
       "fr": "Rapports d'évaluation versionnés avec leurs données, reconstructibles sans clé d'API.",
       "en": "Eval reports versioned with their data, rebuildable without an API key."
     },
     {
-      "fr": "Lecture seule garantie par le code (IMAP readonly, BODY.PEEK) et vérifiée par des tests dédiés.",
-      "en": "Read-only access enforced in code (IMAP readonly, BODY.PEEK) and checked by dedicated tests."
-    },
-    {
-      "fr": "Secrets dans le trousseau du système, jamais en base ni dans les logs.",
-      "en": "Secrets kept in the system keyring, never in the database or the logs."
+      "fr": "Lecture seule garantie par le code (IMAP readonly, BODY.PEEK) et vérifiée par des tests ; secrets dans le trousseau du système.",
+      "en": "Read-only access enforced in code (IMAP readonly, BODY.PEEK) and checked by tests; secrets in the system keyring."
     }
   ],
   "metrics": [
@@ -61,10 +61,10 @@
       }
     },
     {
-      "value": "777",
+      "value": "145",
       "label": {
-        "fr": "mails de test sur 2 boîtes publiques",
-        "en": "test mails across 2 public mailboxes"
+        "fr": "tests backend (pytest)",
+        "en": "backend tests (pytest)"
       }
     }
   ],
@@ -79,5 +79,35 @@
   ],
   "links": {
     "code": "https://github.com/Cheikhna-sakho/mail_filter"
-  }
+  },
+  "gallery": [
+    {
+      "src": "/projects/mail-sorter/fiabilite.png",
+      "width": 1360,
+      "height": 1220,
+      "alt": {
+        "fr": "Écran Fiabilité : part des mails rangés seuls, taux d'acceptation par source et par label avec intervalles de confiance",
+        "en": "Reliability screen: share of mails filed automatically, acceptance rate by source and by label with confidence intervals"
+      },
+      "caption": {
+        "fr": "Fiabilité : chaque source et chaque label sont mesurés avant de ranger seuls (chiffres d'exemple).",
+        "en": "Reliability: every source and label is measured before it files on its own (sample figures)."
+      },
+      "mockup": true
+    },
+    {
+      "src": "/projects/mail-sorter/explorer-par-contact.png",
+      "width": 1360,
+      "height": 760,
+      "alt": {
+        "fr": "Écran Explorer : mails regroupés par contact, avec leurs labels",
+        "en": "Explore screen: mails grouped by contact, with their labels"
+      },
+      "caption": {
+        "fr": "Explorer : les mails regroupés par contact, sans rien déplacer dans les boîtes.",
+        "en": "Explore: mails grouped by contact, without moving anything in the mailboxes."
+      },
+      "mockup": true
+    }
+  ]
 }

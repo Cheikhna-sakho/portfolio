@@ -56,6 +56,7 @@
       "LLM (Anthropic, Azure OpenAI)",
       "Embeddings",
       "Evals LLM",
+      "RAG & agents (concepts)",
       "Claude Code"
     ]
   },

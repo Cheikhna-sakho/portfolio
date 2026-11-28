@@ -195,3 +195,54 @@
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   }
 }
+
+.gallery {
+  display: grid;
+  gap: 40px;
+}
+
+.shot {
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.shot a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: 0 24px 50px -32px color-mix(in srgb, var(--ink) 45%, transparent);
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+.shot a:hover img {
+  transform: scale(1.01);
+}
+
+.shot figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Says plainly that a screen is a design mock-up, not the running app. */
+.mockup {
+  padding: 2px 8px;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--signal-text);
+  border: 1px solid currentColor;
+  border-radius: 4px;
+}

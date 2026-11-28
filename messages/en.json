@@ -48,7 +48,10 @@
       "personal": "Personal",
       "school": "School"
     },
-    "next": "Next project"
+    "next": "Next project",
+    "gallery": "Screens",
+    "mockup": "Mock-up",
+    "openImage": "Open full size"
   },
   "skills": {
     "kicker": "Tech stack",

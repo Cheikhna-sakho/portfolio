@@ -88,5 +88,63 @@
       "fr": "Le dépôt du front est privé ; le code de l'API est public.",
       "en": "The front-end repository is private; the API code is public."
     }
-  }
+  },
+  "gallery": [
+    {
+      "src": "/projects/gpconnect/accueil.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "fr": "Page d'accueil de GPConnect : recherche de trajet par ville de départ et d'arrivée",
+        "en": "GPConnect landing page: trip search by departure and arrival city"
+      },
+      "caption": {
+        "fr": "Accueil : la promesse et la recherche de trajet.",
+        "en": "Landing page: the promise and the trip search."
+      },
+      "mockup": false
+    },
+    {
+      "src": "/projects/gpconnect/negociation.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "fr": "Messagerie : une offre de 45 € pour 8 kg avec les boutons Négocier et Accepter, et une contre-offre déclinée",
+        "en": "Messaging: a 45 € offer for 8 kg with Negotiate and Accept buttons, and a declined counter-offer"
+      },
+      "caption": {
+        "fr": "Négociation en temps réel : offres et contre-offres structurées dans le chat.",
+        "en": "Real-time negotiation: structured offers and counter-offers in the chat."
+      },
+      "mockup": false
+    },
+    {
+      "src": "/projects/gpconnect/code-remise.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "fr": "Mission acceptée : l'expéditeur génère un code de ramassage à six chiffres, avec sa date d'expiration",
+        "en": "Accepted mission: the sender generates a six-digit pick-up code with its expiry time"
+      },
+      "caption": {
+        "fr": "Preuve de remise : un code à usage unique et limité dans le temps, saisi par le transporteur au ramassage.",
+        "en": "Proof of hand-over: a one-time, time-limited code the carrier enters at pick-up."
+      },
+      "mockup": false
+    },
+    {
+      "src": "/projects/gpconnect/litige.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": {
+        "fr": "Mission en litige : motif « Livraison en retard », litige en attente d'arbitrage",
+        "en": "Mission in dispute: reason \"Late delivery\", dispute awaiting arbitration"
+      },
+      "caption": {
+        "fr": "Litige : la mission passe en litige et ne peut plus être annulée tant qu'un admin n'a pas tranché.",
+        "en": "Dispute: the mission enters dispute and can no longer be cancelled until an admin rules on it."
+      },
+      "mockup": false
+    }
+  ]
 }
