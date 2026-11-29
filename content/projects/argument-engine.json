@@ -71,34 +71,5 @@
   "links": {
     "code": "https://github.com/Cheikhna-sakho/argument_driver"
   },
-  "gallery": [
-    {
-      "src": "/projects/argument-engine/conversation.png",
-      "width": 1440,
-      "height": 1180,
-      "alt": {
-        "fr": "Écran de conversation : l'examinateur soumet une prémisse, à droite le registre des prémisses acceptées, rejetées ou en attente",
-        "en": "Conversation screen: the examiner submits a premise; on the right, the registry of accepted, rejected and pending premises"
-      },
-      "caption": {
-        "fr": "Conversation : une prémisse à la fois, et le registre de ce qui a été admis.",
-        "en": "Conversation: one premise at a time, and the registry of what has been conceded."
-      },
-      "mockup": true
-    },
-    {
-      "src": "/projects/argument-engine/bilan.png",
-      "width": 1440,
-      "height": 1339,
-      "alt": {
-        "fr": "Bilan de cohérence : prémisses soutenues, conclusion non établie, prémisse cachée et contradiction résolue",
-        "en": "Coherence report: premises held, conclusion not established, hidden premise and resolved contradiction"
-      },
-      "caption": {
-        "fr": "Bilan de cohérence : ce qui tient ensemble, ce qui n'est pas établi et pourquoi.",
-        "en": "Coherence report: what holds together, what isn't established and why."
-      },
-      "mockup": true
-    }
-  ]
+  "gallery": []
 }

@@ -80,34 +80,5 @@
   "links": {
     "code": "https://github.com/Cheikhna-sakho/mail_filter"
   },
-  "gallery": [
-    {
-      "src": "/projects/mail-sorter/fiabilite.png",
-      "width": 1360,
-      "height": 1220,
-      "alt": {
-        "fr": "Écran Fiabilité : part des mails rangés seuls, taux d'acceptation par source et par label avec intervalles de confiance",
-        "en": "Reliability screen: share of mails filed automatically, acceptance rate by source and by label with confidence intervals"
-      },
-      "caption": {
-        "fr": "Fiabilité : chaque source et chaque label sont mesurés avant de ranger seuls (chiffres d'exemple).",
-        "en": "Reliability: every source and label is measured before it files on its own (sample figures)."
-      },
-      "mockup": true
-    },
-    {
-      "src": "/projects/mail-sorter/explorer-par-contact.png",
-      "width": 1360,
-      "height": 760,
-      "alt": {
-        "fr": "Écran Explorer : mails regroupés par contact, avec leurs labels",
-        "en": "Explore screen: mails grouped by contact, with their labels"
-      },
-      "caption": {
-        "fr": "Explorer : les mails regroupés par contact, sans rien déplacer dans les boîtes.",
-        "en": "Explore: mails grouped by contact, without moving anything in the mailboxes."
-      },
-      "mockup": true
-    }
-  ]
+  "gallery": []
 }
