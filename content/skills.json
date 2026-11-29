@@ -28,7 +28,7 @@
       "RAG",
       "Evals LLM",
       "Claude Code",
-      "Agents (concepts)"
+      "Agents"
     ]
   },
   {
@@ -71,7 +71,8 @@
       "GitHub Actions",
       "Azure",
       "Nx monorepo",
-      "Ansible-like IaC",
+      "Ansible",
+      "Terraform",
       "Git"
     ]
   },

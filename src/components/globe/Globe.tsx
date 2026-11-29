@@ -140,7 +140,7 @@ export function Globe({ label, routesLabel, cities, routes, fallbackRoute }: Pro
 
   // Routes cycle on their own until the visitor picks one (or is hovering them).
   useEffect(() => {
-    if (!ready || !autoplay || hovered || dragging || motionPaused) return;
+    if (!ready || routes.length < 2 || !autoplay || hovered || dragging || motionPaused) return;
     const timer = window.setTimeout(() => setActive((i) => (i + 1) % routes.length), CYCLE_MS);
     return () => window.clearTimeout(timer);
   }, [ready, autoplay, hovered, dragging, motionPaused, active, routes.length]);
@@ -184,7 +184,7 @@ export function Globe({ label, routesLabel, cities, routes, fallbackRoute }: Pro
         onFocus={() => setHovered(true)}
         onBlur={() => setHovered(false)}
       >
-        {ready && (
+        {ready && routes.length > 1 && (
           <div className={styles.tabs} role="group" aria-label={routesLabel}>
             {routes.map((route, i) => (
               <button

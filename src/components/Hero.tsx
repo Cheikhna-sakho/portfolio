@@ -71,7 +71,7 @@ export function Hero({ locale, dict, profile }: Props) {
             routesLabel={dict.hero.routes}
             cities={cities}
             routes={routes}
-            fallbackRoute="next"
+            fallbackRoute="base"
           />
         </div>
       </div>

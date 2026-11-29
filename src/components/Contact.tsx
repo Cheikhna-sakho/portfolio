@@ -59,6 +59,7 @@ export function Contact({ locale, dict, profile }: Props) {
               </li>
             )}
           </ul>
+          <p className={styles.freelance}>{dict.contact.freelance}</p>
         </div>
       </div>
     </section>

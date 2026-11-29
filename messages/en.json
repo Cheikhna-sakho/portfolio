@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Cheikhna Sakho · Full-stack & AI developer",
-    "description": "Full-stack & AI developer (TypeScript, NestJS, React, PostgreSQL, RAG, LLM evals). Nearly 4 years on a B2B SaaS. Available full-time or freelance."
+    "description": "Full-stack & AI developer (TypeScript, NestJS, React, PostgreSQL, RAG, LLM evals). Nearly 4 years on a B2B SaaS. Available now for a full-time role in Paris."
   },
   "nav": {
     "skip": "Skip to content",
@@ -64,13 +64,14 @@
   "contact": {
     "kicker": "Contact",
     "title": "Let's work together",
-    "intro": "I'm looking for a full-time role and I take freelance missions: building RAG, LLM features or a solid backend into your product, with evals to prove it. Drop me a line.",
+    "intro": "I'm looking for a full-time role in Paris or remote, available now. Drop me a line.",
     "email": "Send an email",
     "copy": "Copy address",
     "copied": "Address copied",
     "cv": "CV (PDF)",
     "phone": "Phone",
-    "marquee": "Available · Full-time or freelance"
+    "marquee": "Available now",
+    "freelance": "I also take occasional freelance missions (RAG, LLMs, backend)."
   },
   "footer": {
     "built": "Designed and built by Cheikhna Sakho with Next.js.",

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Cheikhna Sakho · Développeur full-stack & IA",
-    "description": "Développeur full-stack & IA (TypeScript, NestJS, React, PostgreSQL, RAG, évaluations de LLM). Près de 4 ans sur un SaaS B2B. Disponible en CDI ou en freelance."
+    "description": "Développeur full-stack & IA (TypeScript, NestJS, React, PostgreSQL, RAG, évaluations de LLM). Près de 4 ans sur un SaaS B2B. Disponible immédiatement en CDI à Paris."
   },
   "nav": {
     "skip": "Aller au contenu",
@@ -64,13 +64,14 @@
   "contact": {
     "kicker": "Contact",
     "title": "Travaillons ensemble",
-    "intro": "Je cherche un CDI et je prends des missions freelance : intégrer du RAG, des LLM ou un backend solide dans votre produit, avec des évaluations pour le prouver. Écrivez-moi.",
+    "intro": "Je cherche un CDI à Paris ou en remote, disponible immédiatement. Écrivez-moi.",
     "email": "Écrire un e-mail",
     "copy": "Copier l'adresse",
     "copied": "Adresse copiée",
     "cv": "CV (PDF)",
     "phone": "Téléphone",
-    "marquee": "Disponible · CDI ou freelance"
+    "marquee": "Disponible immédiatement",
+    "freelance": "Je prends aussi des missions freelance ponctuelles (RAG, LLM, backend)."
   },
   "footer": {
     "built": "Conçu et développé par Cheikhna Sakho avec Next.js.",

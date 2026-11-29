@@ -7,9 +7,9 @@ import fs from "node:fs";
 import { geoContains, geoInterpolate, geoOrthographic, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 
-// The static fallback shows the "next destination" route.
+// The static fallback shows the first route.
 const globe = JSON.parse(fs.readFileSync("content/globe.json", "utf8"));
-const fallbackRoute = globe.routes.find((route) => route.id === "next");
+const fallbackRoute = globe.routes[0];
 const city = (code) => [globe.cities[code].lon, globe.cities[code].lat];
 const topology = JSON.parse(fs.readFileSync("node_modules/world-atlas/land-110m.json", "utf8"));
 const land = feature(topology, topology.objects.land);

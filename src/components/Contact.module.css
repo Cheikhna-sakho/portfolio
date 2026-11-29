@@ -115,3 +115,10 @@
     padding: 36px;
   }
 }
+
+.freelance {
+  padding-top: 14px;
+  border-top: 1px dashed var(--line);
+  font-size: 0.92rem;
+  color: var(--muted);
+}
