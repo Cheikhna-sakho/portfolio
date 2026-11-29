@@ -95,8 +95,8 @@
     "org": "ETNA",
     "place": "Ivry-sur-Seine",
     "summary": {
-      "fr": "Master en alternance : architecture des SI, backend et bases de données, infrastructure as code. Mémoire sur la restitution des données d'ACV à des publics hétérogènes, sans compromettre la conformité ni la maintenabilité.",
-      "en": "Work-study master's: information-system architecture, backend and databases, infrastructure as code. Thesis on delivering life-cycle-assessment data to very different audiences without compromising compliance or maintainability."
+      "fr": "Master : architecture des SI, backend et bases de données, infrastructure as code. Mémoire sur la restitution des données d'ACV à des publics hétérogènes, sans compromettre la conformité ni la maintenabilité.",
+      "en": "Master's: information-system architecture, backend and databases, infrastructure as code. Thesis on delivering life-cycle-assessment data to very different audiences without compromising compliance or maintainability."
     },
     "points": []
   },
