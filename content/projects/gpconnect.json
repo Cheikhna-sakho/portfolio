@@ -27,6 +27,10 @@
       "en": "Radius search on listings with PostgreSQL 16 and PostGIS; 27 Prisma models."
     },
     {
+      "fr": "Assistant « Que puis-je envoyer ? » en RAG : recherche hybride (plein texte Postgres et embeddings) sur un corpus douanier et IATA, réponse rédigée par Claude qui cite ses sources, et « je ne sais pas » hors corpus sans appeler le modèle. Recherche évaluée sur 26 questions.",
+      "en": "\"What can I send?\" RAG assistant: hybrid search (Postgres full text and embeddings) over customs and IATA sources, an answer written by Claude that cites its sources, and \"I don't know\" outside the corpus without calling the model. Retrieval evaluated on 26 questions."
+    },
+    {
       "fr": "Auth sans mot de passe : OTP, OAuth Google/Apple/Facebook, JWT RS256 en cookies httpOnly et guard CSRF global.",
       "en": "Passwordless auth: OTP, Google/Apple/Facebook OAuth, RS256 JWT in httpOnly cookies and a global CSRF guard."
     },
@@ -79,7 +83,9 @@
     "Stripe Identity",
     "Playwright",
     "Docker",
-    "GitHub Actions"
+    "GitHub Actions",
+    "Claude API",
+    "RAG"
   ],
   "links": {
     "demo": "https://gp-connect-gamma.vercel.app",

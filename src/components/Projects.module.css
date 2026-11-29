@@ -207,3 +207,41 @@
   background: var(--ink);
   color: var(--paper);
 }
+
+/* Product preview: the first screen of the case-study gallery, top-cropped. */
+.thumb {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+}
+
+.thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+  transition: transform 0.6s ease;
+}
+
+.card:hover .thumb img {
+  transform: scale(1.03);
+}
+
+.thumbBadge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 2px 8px;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--signal-text);
+  background: var(--card);
+  border: 1px solid currentColor;
+  border-radius: 4px;
+}

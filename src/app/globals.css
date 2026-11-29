@@ -266,3 +266,10 @@ html.lenis body {
 ::view-transition-new(root) {
   animation-duration: 350ms;
 }
+
+/* Visitor paused motion (PauseMotion): freeze every time-based animation. */
+[data-paused] *,
+[data-paused] *::before,
+[data-paused] *::after {
+  animation-play-state: paused !important;
+}

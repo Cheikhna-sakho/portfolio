@@ -11,3 +11,23 @@
   justify-content: space-between;
   gap: 8px 24px;
 }
+
+.pause {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 12px;
+  font: inherit;
+  color: var(--muted);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.pause:hover,
+.pause[aria-pressed="true"] {
+  color: var(--ink);
+  border-color: var(--ink);
+}

@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { notFound } from "next/navigation";
-import { hasLocale, locales, localizedPath, siteUrl } from "@/i18n/config";
+import { hasLocale, languageAlternates, locales, localizedPath, siteUrl } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { Motion } from "@/components/Motion";
 import "../globals.css";
@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     authors: [{ name: "Cheikhna Sakho" }],
     alternates: {
       canonical: localizedPath(lang),
-      languages: Object.fromEntries(locales.map((l) => [l, localizedPath(l)])),
+      languages: languageAlternates(),
     },
     openGraph: {
       type: "website",

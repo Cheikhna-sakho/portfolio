@@ -1,8 +1,8 @@
 {
   "name": "Cheikhna Sakho",
   "role": {
-    "fr": "Développeur full-stack · orienté backend",
-    "en": "Full-stack developer · backend-leaning"
+    "fr": "Développeur full-stack & IA · RAG, évals, LLM en production",
+    "en": "Full-stack & AI developer · RAG, evals, LLMs in production"
   },
   "location": {
     "fr": "Paris · remote, hybride ou mobilité",
@@ -31,8 +31,8 @@
       "en": "Available now"
     },
     "detail": {
-      "fr": "CDI · Paris, remote ou mobilité",
-      "en": "Full-time · Paris, remote or relocation"
+      "fr": "CDI ou missions freelance · Paris, remote ou mobilité",
+      "en": "Full-time or freelance · Paris, remote or relocation"
     }
   },
   "headline": {
@@ -40,8 +40,8 @@
     "en": "I design and ship software that holds up under load."
   },
   "intro": {
-    "fr": "Développeur full-stack en TypeScript, NestJS, React et PostgreSQL. Près de 4 ans sur un SaaS B2B d'éco-conception, où je porte des fonctionnalités de la conception jusqu'aux tests de charge en production.",
-    "en": "Full-stack developer working in TypeScript, NestJS, React and PostgreSQL. Nearly 4 years on a B2B eco-design SaaS, taking features from design all the way to load tests in production."
+    "fr": "Développeur full-stack (TypeScript, NestJS, React, PostgreSQL) qui intègre des LLM dans de vrais produits : RAG, embeddings et évaluations pour prouver que ça marche. Près de 4 ans sur un SaaS B2B d'éco-conception, de la conception aux tests de charge en production.",
+    "en": "Full-stack developer (TypeScript, NestJS, React, PostgreSQL) who builds LLMs into real products: RAG, embeddings and evals to prove it works. Nearly 4 years on a B2B eco-design SaaS, from design to load tests in production."
   },
   "heroMetrics": [
     {
@@ -52,10 +52,10 @@
       }
     },
     {
-      "value": "30 000+",
+      "value": "3",
       "label": {
-        "fr": "lignes refactorées, à mon initiative",
-        "en": "lines refactored, on my own initiative"
+        "fr": "produits avec LLM ou RAG, chacun mesuré par des évaluations",
+        "en": "products using LLMs or RAG, each measured by evals"
       }
     },
     {

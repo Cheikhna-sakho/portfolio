@@ -25,3 +25,11 @@ export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.cheikhn
   /\/$/,
   "",
 );
+
+/** hreflang map for a page: every locale plus x-default (French, the default locale). */
+export function languageAlternates(segment?: Segment, slug?: string) {
+  return {
+    ...Object.fromEntries(locales.map((l) => [l, localizedPath(l, segment, slug)])),
+    "x-default": localizedPath(defaultLocale, segment, slug),
+  };
+}

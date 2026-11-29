@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { ProjectDetail } from "@/components/ProjectDetail";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { hasLocale, locales, localizedPath } from "@/i18n/config";
+import { hasLocale, languageAlternates, localizedPath } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getProject, getProjects, t } from "@/lib/content";
 
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/projects/[
     description,
     alternates: {
       canonical: localizedPath(lang, "projects", slug),
-      languages: Object.fromEntries(locales.map((l) => [l, localizedPath(l, "projects", slug)])),
+      languages: languageAlternates("projects", slug),
     },
     openGraph: { title: t(project.title, lang), description, type: "article" },
   };

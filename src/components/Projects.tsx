@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { ViewTransition } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import { localizedPath } from "@/i18n/config";
@@ -79,6 +80,22 @@ export function Projects({ locale, dict, projects }: Props) {
                   </div>
                 </div>
                 <div className={styles.cardSide}>
+                  {project.gallery[0] && (
+                    <figure className={styles.thumb}>
+                      <Image
+                        src={project.gallery[0].src}
+                        width={project.gallery[0].width}
+                        height={project.gallery[0].height}
+                        alt={t(project.gallery[0].alt, locale)}
+                        sizes="(min-width: 1000px) 480px, 100vw"
+                      />
+                      {project.gallery[0].mockup && (
+                        <figcaption className={`mono ${styles.thumbBadge}`}>
+                          {dict.projects.mockup}
+                        </figcaption>
+                      )}
+                    </figure>
+                  )}
                   <Metrics locale={locale} metrics={project.metrics} label={dict.projects.metrics} />
                   <Stack items={project.stack} label={dict.projects.stack} />
                 </div>

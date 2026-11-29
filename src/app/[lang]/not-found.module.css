@@ -1,0 +1,36 @@
+.main {
+  min-height: calc(100svh - 140px);
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 16px;
+  padding-block: 64px;
+}
+
+.code {
+  color: var(--signal-text);
+  letter-spacing: 0.1em;
+}
+
+.title {
+  font-size: clamp(2.4rem, 7vw, 4.5rem);
+}
+
+.body {
+  color: var(--muted);
+  max-width: 50ch;
+}
+
+.home {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  margin-top: 8px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 500;
+  text-decoration: none;
+}

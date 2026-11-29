@@ -8,9 +8,9 @@ import { Hero } from "@/components/Hero";
 import { Journey } from "@/components/Journey";
 import { Projects } from "@/components/Projects";
 import { Skills } from "@/components/Skills";
-import { hasLocale, localizedPath } from "@/i18n/config";
+import { hasLocale, localizedPath, siteUrl } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
-import { getJourney, getProfile, getProjects, getSkills } from "@/lib/content";
+import { getJourney, getProfile, getProjects, getSkills, t } from "@/lib/content";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -18,8 +18,30 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
   const dict = await getDictionary(lang);
   const profile = getProfile();
 
+  // Structured data so search engines know who the site is about.
+  const person = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: profile.name,
+    jobTitle: t(profile.role, lang),
+    url: `${siteUrl}${localizedPath(lang)}`,
+    image: profile.photo ? `${siteUrl}${profile.photo.src}` : undefined,
+    address: { "@type": "PostalAddress", addressLocality: "Paris", addressCountry: "FR" },
+    sameAs: [profile.links.github, profile.links.linkedin].filter(Boolean),
+    knowsAbout: getSkills().flatMap((group) => group.items),
+    alumniOf: [
+      { "@type": "EducationalOrganization", name: "ETNA" },
+      { "@type": "EducationalOrganization", name: "Epitech" },
+    ],
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        // "<" is escaped so no value can ever close the script tag.
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(person).replace(/</g, "\\u003c") }}
+      />
       <Header locale={lang} dict={dict} alternateHref={localizedPath(lang === "fr" ? "en" : "fr")} />
       <main id="main">
         <Hero locale={lang} dict={dict} profile={profile} />

@@ -45,6 +45,7 @@ export function Globe({ label, routesLabel, cities, routes, fallbackRoute }: Pro
   const [autoplay, setAutoplay] = useState(true);
   const [hovered, setHovered] = useState(false);
   const [dragging, setDragging] = useState(false);
+  const [motionPaused, setMotionPaused] = useState(false);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -82,7 +83,9 @@ export function Globe({ label, routesLabel, cities, routes, fallbackRoute }: Pro
       setReady(true);
 
       const visibility = new IntersectionObserver(([entry]) =>
-        entry.isIntersecting && !document.hidden ? globe.play() : globe.pause(),
+        entry.isIntersecting && !document.hidden && !document.documentElement.hasAttribute("data-paused")
+          ? globe.play()
+          : globe.pause(),
       );
       visibility.observe(canvas);
 
@@ -97,7 +100,20 @@ export function Globe({ label, routesLabel, cities, routes, fallbackRoute }: Pro
       const onScheme = () => globe.setColors(readColors());
       scheme.addEventListener("change", onScheme);
 
-      const onHidden = () => (document.hidden ? globe.pause() : globe.play());
+      const isPaused = () => document.documentElement.hasAttribute("data-paused");
+      const onHidden = () => (document.hidden || isPaused() ? globe.pause() : globe.play());
+      // Follow the visitor's "pause animations" choice (PauseMotion).
+      const pauseObserver = new MutationObserver(() => {
+        const paused = isPaused();
+        setMotionPaused(paused);
+        if (paused) globe.pause();
+        else globe.play();
+      });
+      pauseObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["data-paused"] });
+      if (isPaused()) {
+        setMotionPaused(true);
+        globe.pause();
+      }
       document.addEventListener("visibilitychange", onHidden);
 
       cleanups.push(
@@ -106,6 +122,7 @@ export function Globe({ label, routesLabel, cities, routes, fallbackRoute }: Pro
         () => window.removeEventListener("pointermove", onPointer),
         () => scheme.removeEventListener("change", onScheme),
         () => document.removeEventListener("visibilitychange", onHidden),
+        () => pauseObserver.disconnect(),
       );
     });
 
@@ -123,10 +140,10 @@ export function Globe({ label, routesLabel, cities, routes, fallbackRoute }: Pro
 
   // Routes cycle on their own until the visitor picks one (or is hovering them).
   useEffect(() => {
-    if (!ready || !autoplay || hovered || dragging) return;
+    if (!ready || !autoplay || hovered || dragging || motionPaused) return;
     const timer = window.setTimeout(() => setActive((i) => (i + 1) % routes.length), CYCLE_MS);
     return () => window.clearTimeout(timer);
-  }, [ready, autoplay, hovered, dragging, active, routes.length]);
+  }, [ready, autoplay, hovered, dragging, motionPaused, active, routes.length]);
 
   const shown = ready ? routes[active] : (routes.find((route) => route.id === fallbackRoute) ?? routes[0]);
 
@@ -184,7 +201,7 @@ export function Globe({ label, routesLabel, cities, routes, fallbackRoute }: Pro
                 {route.label}
               </button>
             ))}
-            {autoplay && !hovered && !dragging && (
+            {autoplay && !hovered && !dragging && !motionPaused && (
               <span key={active} className={styles.timer} style={{ animationDuration: `${CYCLE_MS}ms` }} />
             )}
           </div>

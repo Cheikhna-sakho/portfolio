@@ -19,6 +19,20 @@
   },
   {
     "group": {
+      "fr": "IA",
+      "en": "AI"
+    },
+    "items": [
+      "LLM (Anthropic, Azure OpenAI)",
+      "Embeddings",
+      "RAG",
+      "Evals LLM",
+      "Claude Code",
+      "Agents (concepts)"
+    ]
+  },
+  {
+    "group": {
       "fr": "Front-end",
       "en": "Front-end"
     },
@@ -45,19 +59,6 @@
       "JMeter",
       "Non-régression",
       "Revue de code"
-    ]
-  },
-  {
-    "group": {
-      "fr": "IA",
-      "en": "AI"
-    },
-    "items": [
-      "LLM (Anthropic, Azure OpenAI)",
-      "Embeddings",
-      "Evals LLM",
-      "RAG & agents (concepts)",
-      "Claude Code"
     ]
   },
   {

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Cheikhna Sakho · Développeur full-stack",
-    "description": "Développeur full-stack orienté backend (TypeScript, NestJS, React, PostgreSQL). Près de 4 ans sur un SaaS B2B d'éco-conception. Disponible immédiatement."
+    "title": "Cheikhna Sakho · Développeur full-stack & IA",
+    "description": "Développeur full-stack & IA (TypeScript, NestJS, React, PostgreSQL, RAG, évaluations de LLM). Près de 4 ans sur un SaaS B2B. Disponible en CDI ou en freelance."
   },
   "nav": {
     "skip": "Aller au contenu",
@@ -64,20 +64,22 @@
   "contact": {
     "kicker": "Contact",
     "title": "Travaillons ensemble",
-    "intro": "Je cherche un CDI et je suis disponible immédiatement. Écrivez-moi.",
+    "intro": "Je cherche un CDI et je prends des missions freelance : intégrer du RAG, des LLM ou un backend solide dans votre produit, avec des évaluations pour le prouver. Écrivez-moi.",
     "email": "Écrire un e-mail",
     "copy": "Copier l'adresse",
     "copied": "Adresse copiée",
     "cv": "CV (PDF)",
     "phone": "Téléphone",
-    "marquee": "Disponible immédiatement"
+    "marquee": "Disponible · CDI ou freelance"
   },
   "footer": {
     "built": "Conçu et développé par Cheikhna Sakho avec Next.js.",
-    "source": "Code source"
+    "source": "Code source",
+    "pauseMotion": "Mettre les animations en pause",
+    "resumeMotion": "Reprendre les animations"
   },
   "notFound": {
-    "title": "Colis introuvable",
+    "title": "Page introuvable",
     "body": "Cette page n'existe pas ou a été déplacée.",
     "home": "Retour à l'accueil"
   }

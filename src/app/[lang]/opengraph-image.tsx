@@ -2,7 +2,7 @@ import { hasLocale, locales } from "@/i18n/config";
 import { getProfile, t } from "@/lib/content";
 import { ogSize, renderOg } from "@/lib/og";
 
-export const alt = "Cheikhna Sakho · Full-stack developer";
+export const alt = "Cheikhna Sakho · Full-stack & AI developer";
 export const size = ogSize;
 export const contentType = "image/png";
 export const generateStaticParams = () => locales.map((lang) => ({ lang }));

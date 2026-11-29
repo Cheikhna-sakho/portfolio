@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Cheikhna Sakho · Full-stack developer",
-    "description": "Backend-leaning full-stack developer (TypeScript, NestJS, React, PostgreSQL). Nearly 4 years on a B2B eco-design SaaS. Available now."
+    "title": "Cheikhna Sakho · Full-stack & AI developer",
+    "description": "Full-stack & AI developer (TypeScript, NestJS, React, PostgreSQL, RAG, LLM evals). Nearly 4 years on a B2B SaaS. Available full-time or freelance."
   },
   "nav": {
     "skip": "Skip to content",
@@ -64,20 +64,22 @@
   "contact": {
     "kicker": "Contact",
     "title": "Let's work together",
-    "intro": "I'm looking for a full-time role and I'm available now. Drop me a line.",
+    "intro": "I'm looking for a full-time role and I take freelance missions: building RAG, LLM features or a solid backend into your product, with evals to prove it. Drop me a line.",
     "email": "Send an email",
     "copy": "Copy address",
     "copied": "Address copied",
     "cv": "CV (PDF)",
     "phone": "Phone",
-    "marquee": "Available now"
+    "marquee": "Available · Full-time or freelance"
   },
   "footer": {
     "built": "Designed and built by Cheikhna Sakho with Next.js.",
-    "source": "Source code"
+    "source": "Source code",
+    "pauseMotion": "Pause animations",
+    "resumeMotion": "Resume animations"
   },
   "notFound": {
-    "title": "Parcel not found",
+    "title": "Page not found",
     "body": "This page doesn't exist or has moved.",
     "home": "Back to home"
   }
