@@ -71,7 +71,8 @@
     "cv": "CV (PDF)",
     "phone": "Phone",
     "marquee": "Available now",
-    "freelance": "I also take occasional freelance missions (RAG, LLMs, backend)."
+    "freelance": "I also take occasional freelance missions (RAG, LLMs, backend).",
+    "otherCv": "CV in French (PDF)"
   },
   "footer": {
     "built": "Designed and built by Cheikhna Sakho with Next.js.",

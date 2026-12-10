@@ -44,10 +44,10 @@
   ],
   "metrics": [
     {
-      "value": "20",
+      "value": "24",
       "label": {
-        "fr": "scénarios d'évaluation rejoués",
-        "en": "replayed eval scenarios"
+        "fr": "cas d'évaluation gelés (10 par camp, 4 neutres)",
+        "en": "frozen eval cases (10 per side, 4 neutral)"
       }
     },
     {

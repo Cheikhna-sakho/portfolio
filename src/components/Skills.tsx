@@ -23,8 +23,8 @@ export function Skills({ locale, dict, groups }: Props) {
             <dd>
               <ul className={styles.items}>
                 {group.items.map((item) => (
-                  <li key={item} className="mono">
-                    {item}
+                  <li key={t(item, "en")} className="mono">
+                    {t(item, locale)}
                   </li>
                 ))}
               </ul>

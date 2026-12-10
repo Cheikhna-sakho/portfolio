@@ -71,7 +71,8 @@
     "cv": "CV (PDF)",
     "phone": "Téléphone",
     "marquee": "Disponible immédiatement",
-    "freelance": "Je prends aussi des missions freelance ponctuelles (RAG, LLM, backend)."
+    "freelance": "Je prends aussi des missions freelance ponctuelles (RAG, LLM, backend).",
+    "otherCv": "CV en anglais (PDF)"
   },
   "footer": {
     "built": "Conçu et développé par Cheikhna Sakho avec Next.js.",

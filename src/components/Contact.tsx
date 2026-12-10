@@ -51,6 +51,15 @@ export function Contact({ locale, dict, profile }: Props) {
                 </a>
               </li>
             ))}
+            <li>
+              <a
+                href={profile.cv[locale === "fr" ? "en" : "fr"]}
+                download
+                hrefLang={locale === "fr" ? "en" : "fr"}
+              >
+                {dict.contact.otherCv} <span aria-hidden="true">↓</span>
+              </a>
+            </li>
             {profile.showPhone && profile.phone && (
               <li>
                 <a href={`tel:${profile.phone.replace(/\s/g, "")}`}>

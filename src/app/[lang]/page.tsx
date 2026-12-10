@@ -28,7 +28,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     image: profile.photo ? `${siteUrl}${profile.photo.src}` : undefined,
     address: { "@type": "PostalAddress", addressLocality: "Paris", addressCountry: "FR" },
     sameAs: [profile.links.github, profile.links.linkedin].filter(Boolean),
-    knowsAbout: getSkills().flatMap((group) => group.items),
+    knowsAbout: getSkills()
+      .filter((group) => t(group.group, "en") !== "Languages")
+      .flatMap((group) => group.items.map((item) => t(item, lang))),
     alumniOf: [
       { "@type": "EducationalOrganization", name: "ETNA" },
       { "@type": "EducationalOrganization", name: "Epitech" },

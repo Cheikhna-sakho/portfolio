@@ -60,7 +60,8 @@ const stepSchema = z.object({
   current: z.boolean().default(false),
 });
 
-const skillsSchema = z.array(z.object({ group: text, note: text.optional(), items: z.array(z.string()) }));
+// An item is a plain string (tool names) or { fr, en } when it needs translating.
+const skillsSchema = z.array(z.object({ group: text, note: text.optional(), items: z.array(text) }));
 
 const projectSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/),
