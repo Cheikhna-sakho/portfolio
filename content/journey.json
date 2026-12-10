@@ -46,8 +46,8 @@
       "en": "Experience"
     },
     "period": {
-      "fr": "Janv. 2023 – aujourd'hui",
-      "en": "Jan 2023 – present"
+      "fr": "Janv. 2023 – oct. 2026",
+      "en": "Jan 2023 – Oct 2026"
     },
     "kind": "work",
     "title": {
@@ -70,7 +70,7 @@
         "en": "Owned the Ecopassport widget end to end: multi-tenant server, React SSR, 16 KB client script, CI and Azure deployment."
       },
       {
-        "fr": "Je fais passer un test de charge JMeter à chaque release, avec métriques transmises aux clients (dernière campagne : 0 erreur, p95 à 1,29 s).",
+        "fr": "J'ai fait passer un test de charge JMeter à chaque release, avec métriques transmises aux clients (dernière campagne : 0 erreur, p95 à 1,29 s).",
         "en": "Load-tested every release with JMeter and shared the metrics with clients (latest run: 0 errors, p95 1.29 s)."
       },
       {
@@ -78,7 +78,7 @@
         "en": "Built the bilingual LCA report generator and the calculation engine's non-regression suite."
       }
     ],
-    "current": true
+    "current": false
   },
   {
     "id": "etna",

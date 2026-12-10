@@ -18,25 +18,74 @@
     "en": "A multi-tenant Node/Express TypeScript server, with PostgreSQL and Prisma, rendering the widget with React SSR. On the client, a ~16 KB dependency-free script injects it. I chose a client-side optimisation over a Redis cache: a component you don't build is a component you don't have to maintain."
   },
   "role": {
-    "fr": "Responsable de bout en bout, de la conception à la production, avec environ 60 % des commits. Je valide chaque release par un test de charge et je transmets les métriques aux clients.",
-    "en": "End-to-end owner from design to production, with about 60% of the commits. I validate every release with a load test and share the metrics with clients."
+    "fr": "Responsable de bout en bout, de la conception à la production, avec environ 60 % des commits. J'ai validé chaque release par un test de charge et transmis les métriques aux clients.",
+    "en": "End-to-end owner from design to production, with about 60% of the commits. I validated every release with a load test and shared the metrics with clients."
   },
   "highlights": [
-    { "fr": "Environ 14 modules métier pour couvrir 17 catégories de produits.", "en": "About 14 business modules covering 17 product categories." },
-    { "fr": "CI GitHub Actions et déploiement sur Azure App Service.", "en": "GitHub Actions CI and deployment on Azure App Service." },
-    { "fr": "Campagne JMeter avant chaque release, avec 100 utilisateurs virtuels.", "en": "JMeter campaign before every release, with 100 virtual users." },
-    { "fr": "En production chez de grands e-commerçants (noms sous NDA).", "en": "Live at major e-commerce retailers (names under NDA)." }
+    {
+      "fr": "Environ 14 modules métier pour couvrir 17 catégories de produits.",
+      "en": "About 14 business modules covering 17 product categories."
+    },
+    {
+      "fr": "CI GitHub Actions et déploiement sur Azure App Service.",
+      "en": "GitHub Actions CI and deployment on Azure App Service."
+    },
+    {
+      "fr": "Campagne JMeter avant chaque release, avec 100 utilisateurs virtuels.",
+      "en": "JMeter campaign before every release, with 100 virtual users."
+    },
+    {
+      "fr": "En production chez de grands e-commerçants (noms sous NDA).",
+      "en": "Live at major e-commerce retailers (names under NDA)."
+    }
   ],
   "metrics": [
-    { "value": "52 509", "label": { "fr": "requêtes lors du dernier test", "en": "requests in the latest test" } },
-    { "value": "0", "label": { "fr": "erreur", "en": "errors" } },
-    { "value": "1,29 s", "label": { "fr": "latence p95", "en": "p95 latency" } },
-    { "value": "~16 Ko", "label": { "fr": "script client, sans dépendance", "en": "client script, zero dependencies" } }
+    {
+      "value": "52 509",
+      "label": {
+        "fr": "requêtes lors du dernier test",
+        "en": "requests in the latest test"
+      }
+    },
+    {
+      "value": "0",
+      "label": {
+        "fr": "erreur",
+        "en": "errors"
+      }
+    },
+    {
+      "value": "1,29 s",
+      "label": {
+        "fr": "latence p95",
+        "en": "p95 latency"
+      }
+    },
+    {
+      "value": "~16 Ko",
+      "label": {
+        "fr": "script client, sans dépendance",
+        "en": "client script, zero dependencies"
+      }
+    }
   ],
-  "stack": ["TypeScript", "Node.js", "Express", "React SSR", "PostgreSQL", "Prisma", "Azure", "GitHub Actions", "JMeter"],
+  "stack": [
+    "TypeScript",
+    "Node.js",
+    "Express",
+    "React SSR",
+    "PostgreSQL",
+    "Prisma",
+    "Azure",
+    "GitHub Actions",
+    "JMeter"
+  ],
   "links": {
     "demo": null,
     "code": null,
-    "note": { "fr": "Code propriétaire (Holis). Détails techniques disponibles en entretien.", "en": "Proprietary code (Holis). Technical details happy to discuss in interview." }
+    "note": {
+      "fr": "Code propriétaire (Holis). Détails techniques disponibles en entretien.",
+      "en": "Proprietary code (Holis). Technical details happy to discuss in interview."
+    }
   }
 }
