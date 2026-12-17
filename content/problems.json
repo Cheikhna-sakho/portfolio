@@ -261,8 +261,8 @@
             "en": "JMeter on every change, target set by the client. Two campaigns: 52,509 requests, 0 errors, p95 1.29 s (100 users, 10 min) and 140,139 requests at ~700 req/s (200 users). Redis considered then dropped: Azure and a client-side singleton were enough."
           },
           "limit": {
-            "fr": "Latence moyenne d'environ 950 ms, sans cache.",
-            "en": "Average latency of about 950 ms, with no cache."
+            "fr": "Latence moyenne de 951 ms, sans cache (campagne de novembre 2025, 100 utilisateurs).",
+            "en": "Average latency of 951 ms, with no cache (November 2025 campaign, 100 users)."
           }
         }
       ]
