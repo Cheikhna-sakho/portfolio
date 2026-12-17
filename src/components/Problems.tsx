@@ -9,12 +9,12 @@ import styles from "./Problems.module.css";
 type Props = { locale: Locale; dict: Dictionary; content: ProblemsContent };
 
 /**
- * Experience by recurring problem. Wide screens get a problems x projects
+ * Experience by recurring problem, grouped into families. Wide screens get a problems x projects
  * table followed by one folded card per problem; narrow screens drop the table
  * and show its cells inside each card instead.
  */
 export function Problems({ locale, dict, content }: Props) {
-  const { columns, problems } = content;
+  const { columns, families } = content;
 
   return (
     <section id="problems" className={`container ${styles.section}`} aria-labelledby="problems-title">
@@ -34,7 +34,9 @@ export function Problems({ locale, dict, content }: Props) {
             {columns.map((column) => (
               <th key={column.id} scope="col">
                 {column.project ? (
-                  <Link href={localizedPath(locale, "projects", column.project)}>{t(column.label, locale)}</Link>
+                  <Link href={localizedPath(locale, "projects", column.project)}>
+                    {t(column.label, locale)}
+                  </Link>
                 ) : (
                   t(column.label, locale)
                 )}
@@ -42,57 +44,72 @@ export function Problems({ locale, dict, content }: Props) {
             ))}
           </tr>
         </thead>
-        <tbody>
-          {problems.map((problem) => (
-            <tr key={problem.id}>
-              <th scope="row">{t(problem.title, locale)}</th>
-              {columns.map((column) => {
-                const cell = problem.cells[column.id];
-                return (
-                  <td key={column.id} data-filled={cell ? "" : undefined}>
-                    {cell && t(cell, locale)}
-                  </td>
-                );
-              })}
+        {families.map((family) => (
+          <tbody key={family.id}>
+            <tr className={styles.familyRow}>
+              <th scope="rowgroup" colSpan={columns.length + 1}>
+                {t(family.title, locale)}
+              </th>
             </tr>
-          ))}
-        </tbody>
+            {family.problems.map((problem) => (
+              <tr key={problem.id}>
+                <th scope="row">{t(problem.title, locale)}</th>
+                {columns.map((column) => {
+                  const cell = problem.cells[column.id];
+                  return (
+                    <td key={column.id} data-filled={cell ? "" : undefined}>
+                      {cell && t(cell, locale)}
+                    </td>
+                  );
+                })}
+              </tr>
+            ))}
+          </tbody>
+        ))}
       </table>
 
       <h3 className={styles.cardsTitle}>{dict.problems.details}</h3>
-      <ul className={styles.cards}>
-        {problems.map((problem) => {
-          const met = columns.filter((column) => problem.cells[column.id]);
-          return (
-            <li key={problem.id}>
-              <details className={styles.card}>
-                <summary>
-                  <span className={styles.name}>{t(problem.title, locale)}</span>
-                  {met.map((column) => (
-                    <span key={column.id} className={styles.cell}>
-                      <b>{t(column.label, locale)}</b> {t(problem.cells[column.id], locale)}
-                    </span>
-                  ))}
-                </summary>
-                <dl>
-                  <dt>{dict.problems.problem}</dt>
-                  <dd>{t(problem.problem, locale)}</dd>
-                  <dt>{dict.problems.where}</dt>
-                  <dd>{met.map((column) => t(column.label, locale)).join(", ")}</dd>
-                  <dt>{dict.problems.decisions}</dt>
-                  <dd>{t(problem.decisions, locale)}</dd>
-                  {problem.limit && (
-                    <>
-                      <dt>{dict.problems.limit}</dt>
-                      <dd>{t(problem.limit, locale)}</dd>
-                    </>
-                  )}
-                </dl>
-              </details>
-            </li>
-          );
-        })}
-      </ul>
+      {families.map((family) => (
+        <div key={family.id} className={styles.family}>
+          <div className={styles.familyHead}>
+            <h4>{t(family.title, locale)}</h4>
+            <p>{t(family.intro, locale)}</p>
+          </div>
+          <ul className={styles.cards}>
+            {family.problems.map((problem) => {
+              const met = columns.filter((column) => problem.cells[column.id]);
+              return (
+                <li key={problem.id}>
+                  <details className={styles.card}>
+                    <summary>
+                      <span className={styles.name}>{t(problem.title, locale)}</span>
+                      {met.map((column) => (
+                        <span key={column.id} className={styles.cell}>
+                          <b>{t(column.label, locale)}</b> {t(problem.cells[column.id], locale)}
+                        </span>
+                      ))}
+                    </summary>
+                    <dl>
+                      <dt>{dict.problems.problem}</dt>
+                      <dd>{t(problem.problem, locale)}</dd>
+                      <dt>{dict.problems.where}</dt>
+                      <dd>{met.map((column) => t(column.label, locale)).join(", ")}</dd>
+                      <dt>{dict.problems.decisions}</dt>
+                      <dd>{t(problem.decisions, locale)}</dd>
+                      {problem.limit && (
+                        <>
+                          <dt>{dict.problems.limit}</dt>
+                          <dd>{t(problem.limit, locale)}</dd>
+                        </>
+                      )}
+                    </dl>
+                  </details>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      ))}
     </section>
   );
 }

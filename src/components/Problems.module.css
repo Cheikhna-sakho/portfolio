@@ -7,8 +7,27 @@
 }
 
 .cardsTitle {
-  margin-bottom: 8px;
+  margin-bottom: 24px;
   font-size: 1.3rem;
+}
+
+.family + .family {
+  margin-top: 40px;
+}
+
+.familyHead {
+  margin-bottom: 14px;
+}
+
+.familyHead h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.familyHead p {
+  color: var(--muted);
 }
 
 .cards {
@@ -104,6 +123,15 @@
   }
 }
 
+/* Families sit beside their cards as soon as there is room. */
+@media (min-width: 900px) {
+  .family {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 40px;
+  }
+}
+
 /* Seven project columns need the full container: below this, cards only. */
 @media (min-width: 1120px) {
   .grid {
@@ -138,6 +166,13 @@
   .grid tbody th {
     font-size: 0.9rem;
     font-weight: 600;
+  }
+  .grid .familyRow th {
+    padding: 22px 0 6px;
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    color: var(--signal-text);
+    border-bottom-color: var(--ink);
   }
   .grid td[data-filled] {
     background: var(--paper-2);

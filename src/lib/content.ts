@@ -67,14 +67,21 @@ const skillsSchema = z.array(z.object({ group: text, note: text.optional(), item
 const problemsSchema = z.object({
   /** `project` links the column to its case study, when there is one. */
   columns: z.array(z.object({ id: z.string(), label: text, project: z.string().optional() })),
-  problems: z.array(
+  families: z.array(
     z.object({
       id: z.string(),
       title: text,
-      problem: text,
-      cells: z.record(z.string(), text),
-      decisions: text,
-      limit: text.optional(),
+      intro: text,
+      problems: z.array(
+        z.object({
+          id: z.string(),
+          title: text,
+          problem: text,
+          cells: z.record(z.string(), text),
+          decisions: text,
+          limit: text.optional(),
+        }),
+      ),
     }),
   ),
 });
