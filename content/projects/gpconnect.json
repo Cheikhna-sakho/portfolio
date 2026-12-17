@@ -45,21 +45,21 @@
   ],
   "metrics": [
     {
-      "value": "270",
+      "value": "341",
       "label": {
         "fr": "tests unitaires",
         "en": "unit tests"
       }
     },
     {
-      "value": "73",
+      "value": "90",
       "label": {
         "fr": "tests e2e API",
         "en": "API e2e tests"
       }
     },
     {
-      "value": "22",
+      "value": "24",
       "label": {
         "fr": "parcours Playwright",
         "en": "Playwright journeys"

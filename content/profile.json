@@ -1,8 +1,8 @@
 {
   "name": "Cheikhna Sakho",
   "role": {
-    "fr": "Développeur full-stack & IA · RAG, évals, LLM en production",
-    "en": "Full-stack & AI developer · RAG, evals, LLMs in production"
+    "fr": "Développeur full-stack & IA · RAG, évals",
+    "en": "Full-stack & AI developer · RAG, evals"
   },
   "location": {
     "fr": "Paris · remote ou hybride",
@@ -59,7 +59,7 @@
       }
     },
     {
-      "value": "343",
+      "value": "431",
       "label": {
         "fr": "tests unitaires et e2e sur GPConnect, mon projet solo",
         "en": "unit and e2e tests on GPConnect, my solo project"
