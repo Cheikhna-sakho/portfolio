@@ -30,8 +30,8 @@
       "en": "Local embedding models compared with mistral-embed: less accurate, but nothing leaves the computer."
     },
     {
-      "fr": "Rapports d'évaluation versionnés avec leurs données, reconstructibles sans clé d'API.",
-      "en": "Eval reports versioned with their data, rebuildable without an API key."
+      "fr": "Rapports versionnés, données retéléchargées depuis la source publique et vérifiées par empreinte.",
+      "en": "Versioned reports, with the data downloaded again from its public source and checked by hash."
     },
     {
       "fr": "Lecture seule garantie par le code (IMAP readonly, BODY.PEEK) et vérifiée par des tests ; secrets dans le trousseau du système.",
