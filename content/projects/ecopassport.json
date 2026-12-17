@@ -31,8 +31,8 @@
       "en": "GitHub Actions CI and deployment on Azure App Service."
     },
     {
-      "fr": "Campagne JMeter avant chaque release, avec 100 utilisateurs virtuels.",
-      "en": "JMeter campaign before every release, with 100 virtual users."
+      "fr": "Campagne JMeter avant chaque release. Deux campagnes de référence : 100 et 200 utilisateurs virtuels.",
+      "en": "JMeter campaign before every release. Two reference campaigns: 100 and 200 virtual users."
     },
     {
       "fr": "En production chez de grands e-commerçants (noms sous NDA).",
@@ -41,28 +41,40 @@
   ],
   "metrics": [
     {
-      "value": "52 509",
+      "value": {
+        "fr": "52 509",
+        "en": "52,509"
+      },
       "label": {
-        "fr": "requêtes lors du dernier test",
-        "en": "requests in the latest test"
+        "fr": "requêtes, 0 erreur (100 utilisateurs, 10 min)",
+        "en": "requests, 0 errors (100 users, 10 min)"
       }
     },
     {
-      "value": "0",
+      "value": {
+        "fr": "140 139",
+        "en": "140,139"
+      },
       "label": {
-        "fr": "erreur",
-        "en": "errors"
+        "fr": "requêtes à ~700 req/s (autre campagne, 200 utilisateurs)",
+        "en": "requests at ~700 req/s (another campaign, 200 users)"
       }
     },
     {
-      "value": "1,29 s",
+      "value": {
+        "fr": "1,29 s",
+        "en": "1.29 s"
+      },
       "label": {
-        "fr": "latence p95",
-        "en": "p95 latency"
+        "fr": "latence p95 (campagne à 100 utilisateurs)",
+        "en": "p95 latency (100-user campaign)"
       }
     },
     {
-      "value": "~16 Ko",
+      "value": {
+        "fr": "~16 Ko",
+        "en": "~16 KB"
+      },
       "label": {
         "fr": "script client, sans dépendance",
         "en": "client script, zero dependencies"

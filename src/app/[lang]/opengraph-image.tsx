@@ -15,7 +15,7 @@ export default async function Image({ params }: { params: Promise<{ lang: string
     eyebrow: t(profile.role, locale),
     title: profile.name,
     subtitle: t(profile.headline, locale),
-    footer: `${t(profile.availability.label, locale)} · cheikhnasakho.fr`,
+    footer: `${t(profile.availability.detail, locale)} · cheikhnasakho.fr`,
     withPhoto: true,
   });
 }

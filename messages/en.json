@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Cheikhna Sakho · Full-stack & AI developer",
-    "description": "Full-stack & AI developer (TypeScript, NestJS, React, PostgreSQL, RAG, LLM evals). Nearly 4 years on a B2B SaaS. Available now for a full-time role in Paris."
+    "description": "Full-stack & AI developer (TypeScript, NestJS, React, PostgreSQL, RAG, LLM evals). Nearly 4 years on a B2B SaaS. Looking for a full-time role: Paris, remote or hybrid."
   },
   "nav": {
     "skip": "Skip to content",
@@ -65,14 +65,14 @@
   "contact": {
     "kicker": "Contact",
     "title": "Let's work together",
-    "intro": "I'm looking for a full-time role in Paris or remote, available now. Drop me a line.",
+    "intro": "I'm looking for a full-time role: Paris, remote or hybrid. Drop me a line.",
     "email": "Send an email",
     "copy": "Copy address",
     "copied": "Address copied",
     "cv": "CV (PDF)",
     "phone": "Phone",
     "marquee": "Available now",
-    "freelance": "I also take occasional freelance missions (RAG, LLMs, backend).",
+    "freelance": "I also take occasional freelance projects (RAG, LLMs, backend).",
     "otherCv": "CV in French (PDF)"
   },
   "footer": {
@@ -87,7 +87,7 @@
     "home": "Back to home"
   },
   "problems": {
-    "kicker": "Experience",
+    "kicker": "Know-how",
     "title": "Problems I can solve",
     "intro": "Tools change, problems stay.",
     "caption": "Problems solved, by project",

@@ -10,12 +10,12 @@
     {
       "id": "base",
       "label": {
-        "fr": "Paris",
-        "en": "Paris"
+        "fr": "CDI",
+        "en": "Full-time"
       },
       "detail": {
-        "fr": "CDI, remote ou hybride · Holis, ETNA, Epitech",
-        "en": "Full-time, remote or hybrid · Holis, ETNA, Epitech"
+        "fr": "Paris, remote ou hybride · Holis, ETNA, Epitech",
+        "en": "Paris, remote or hybrid · Holis, ETNA, Epitech"
       },
       "href": "#journey",
       "center": {

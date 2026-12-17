@@ -45,10 +45,13 @@
   },
   "heroMetrics": [
     {
-      "value": "52 509",
+      "value": {
+        "fr": "52 509",
+        "en": "52,509"
+      },
       "label": {
-        "fr": "requêtes, 0 erreur, lors du dernier test de charge",
-        "en": "requests, 0 errors, in the latest load test"
+        "fr": "requêtes, 0 erreur (100 utilisateurs, 10 min) ; autre campagne : 140 139 requêtes à ~700 req/s (200 utilisateurs)",
+        "en": "requests, 0 errors (100 users, 10 min); another campaign: 140,139 requests at ~700 req/s (200 users)"
       }
     },
     {
@@ -59,10 +62,10 @@
       }
     },
     {
-      "value": "431",
+      "value": "455",
       "label": {
-        "fr": "tests unitaires et e2e sur GPConnect, mon projet solo",
-        "en": "unit and e2e tests on GPConnect, my solo project"
+        "fr": "tests sur GPConnect, mon projet solo : 341 unitaires, 90 e2e et 24 parcours Playwright",
+        "en": "tests on GPConnect, my solo project: 341 unit, 90 e2e and 24 Playwright journeys"
       }
     }
   ],

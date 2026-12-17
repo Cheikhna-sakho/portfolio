@@ -252,13 +252,13 @@
           },
           "cells": {
             "ecopassport": {
-              "fr": "140 139 requêtes à ~700 req/s",
-              "en": "140,139 requests at ~700 req/s"
+              "fr": "Deux campagnes JMeter, jusqu'à ~700 req/s",
+              "en": "Two JMeter campaigns, up to ~700 req/s"
             }
           },
           "decisions": {
-            "fr": "JMeter à chaque évolution, cible fixée par le client. À 100 utilisateurs : 52 509 requêtes, 0 erreur, p95 1,29 s. Redis envisagé puis abandonné : Azure et un singleton côté client ont suffi.",
-            "en": "JMeter on every change, target set by the client. At 100 users: 52,509 requests, 0 errors, p95 1.29 s. Redis considered then dropped: Azure and a client-side singleton were enough."
+            "fr": "JMeter à chaque évolution, cible fixée par le client. Deux campagnes : 52 509 requêtes, 0 erreur, p95 1,29 s (100 utilisateurs, 10 min) et 140 139 requêtes à ~700 req/s (200 utilisateurs). Redis envisagé puis abandonné : Azure et un singleton côté client ont suffi.",
+            "en": "JMeter on every change, target set by the client. Two campaigns: 52,509 requests, 0 errors, p95 1.29 s (100 users, 10 min) and 140,139 requests at ~700 req/s (200 users). Redis considered then dropped: Azure and a client-side singleton were enough."
           },
           "limit": {
             "fr": "Latence moyenne d'environ 950 ms, sans cache.",
@@ -316,8 +316,8 @@
             }
           },
           "decisions": {
-            "fr": "Aucun vrai mail envoyé à un LLM. Évaluations sur des boîtes publiques uniquement.",
-            "en": "No real mail sent to an LLM. Evaluations on public mailboxes only."
+            "fr": "Aucun mail privé envoyé à un service externe : les évaluations publiées (Jev, embeddings Mistral, LLM) portent uniquement sur le corpus public Enron.",
+            "en": "No private mail sent to an external service: the published evaluations (Jev, Mistral embeddings, LLM) only use the public Enron corpus."
           }
         }
       ]
@@ -354,8 +354,8 @@
             }
           },
           "decisions": {
-            "fr": "GPConnect : 341 tests unitaires, 90 tests e2e de l'API, 24 parcours Playwright. Tri de mails : 91 tests backend.",
-            "en": "GPConnect: 341 unit tests, 90 API e2e tests, 24 Playwright journeys. Mail Sorter: 91 backend tests."
+            "fr": "GPConnect : 455 tests, dont 341 unitaires, 90 e2e et 24 parcours Playwright. Tri de mails : 91 tests backend.",
+            "en": "GPConnect: 455 tests, including 341 unit, 90 e2e and 24 Playwright journeys. Mail Sorter: 91 backend tests."
           }
         },
         {

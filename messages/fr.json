@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Cheikhna Sakho · Développeur full-stack & IA",
-    "description": "Développeur full-stack & IA (TypeScript, NestJS, React, PostgreSQL, RAG, évaluations de LLM). Près de 4 ans sur un SaaS B2B. Disponible immédiatement en CDI à Paris."
+    "description": "Développeur full-stack & IA (TypeScript, NestJS, React, PostgreSQL, RAG, évaluations de LLM). Près de 4 ans sur un SaaS B2B. En recherche d'un CDI : Paris, remote ou hybride."
   },
   "nav": {
     "skip": "Aller au contenu",
@@ -65,7 +65,7 @@
   "contact": {
     "kicker": "Contact",
     "title": "Travaillons ensemble",
-    "intro": "Je cherche un CDI à Paris ou en remote, disponible immédiatement. Écrivez-moi.",
+    "intro": "Je cherche un CDI : Paris, remote ou hybride. Écrivez-moi.",
     "email": "Écrire un e-mail",
     "copy": "Copier l'adresse",
     "copied": "Adresse copiée",
@@ -87,7 +87,7 @@
     "home": "Retour à l'accueil"
   },
   "problems": {
-    "kicker": "Expérience",
+    "kicker": "Savoir-faire",
     "title": "Problèmes que je sais résoudre",
     "intro": "Les outils changent, les problèmes restent.",
     "caption": "Problèmes résolus, par projet",

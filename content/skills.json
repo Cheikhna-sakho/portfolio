@@ -26,7 +26,10 @@
       "LLM (Anthropic, Azure OpenAI)",
       "Embeddings",
       "RAG",
-      "Evals LLM",
+      {
+        "fr": "Évals LLM",
+        "en": "LLM evals"
+      },
       "Claude Code",
       "Agents"
     ]
@@ -55,10 +58,19 @@
       "Jest",
       "Vitest",
       "Playwright",
-      "Tests e2e",
+      {
+        "fr": "Tests e2e",
+        "en": "E2e tests"
+      },
       "JMeter",
-      "Non-régression",
-      "Revue de code"
+      {
+        "fr": "Non-régression",
+        "en": "Non-regression tests"
+      },
+      {
+        "fr": "Revue de code",
+        "en": "Code review"
+      }
     ]
   },
   {
