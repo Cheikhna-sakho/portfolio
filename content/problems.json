@@ -354,8 +354,8 @@
             }
           },
           "decisions": {
-            "fr": "GPConnect : 341 tests unitaires, 90 tests e2e de l'API, 24 parcours Playwright. Tri de mails : 170 tests backend.",
-            "en": "GPConnect: 341 unit tests, 90 API e2e tests, 24 Playwright journeys. Mail Sorter: 170 backend tests."
+            "fr": "GPConnect : 341 tests unitaires, 90 tests e2e de l'API, 24 parcours Playwright. Tri de mails : 91 tests backend.",
+            "en": "GPConnect: 341 unit tests, 90 API e2e tests, 24 Playwright journeys. Mail Sorter: 91 backend tests."
           }
         },
         {
@@ -375,8 +375,8 @@
             }
           },
           "decisions": {
-            "fr": "Évaluation hors ligne, dans l'ordre historique / zero-shot / LLM. Boîte L (213 mails) : 80,9 / 57,8 / 45,1 %. Boîte K (564 mails) : 49,1 / 30,2 / 18,7 %.",
-            "en": "Offline evaluation, in the order history / zero-shot / LLM. Mailbox L (213 mails): 80.9 / 57.8 / 45.1%. Mailbox K (564 mails): 49.1 / 30.2 / 18.7%."
+            "fr": "Évaluation hors ligne sur les mails classés dans un dossier, dans l'ordre historique / zero-shot / LLM. Boîte L (173 mails) : 80,9 / 57,8 / 45,1 %. Boîte K (523 mails) : 49,1 / 30,2 / 18,2 %, les 16 absences de réponse du LLM comptant comme des échecs.",
+            "en": "Offline evaluation on mails filed in a folder, in the order history / zero-shot / LLM. Mailbox L (173 mails): 80.9 / 57.8 / 45.1%. Mailbox K (523 mails): 49.1 / 30.2 / 18.2%, with the LLM's 16 missing answers counted as failures."
           },
           "limit": {
             "fr": "L'historique n'est pas encore branché au moteur.",

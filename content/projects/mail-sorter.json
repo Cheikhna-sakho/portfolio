@@ -55,19 +55,19 @@
         "en": "49.1%"
       },
       "label": {
-        "fr": "historique, boîte K (zero-shot 30,2 %, LLM 18,7 %)",
-        "en": "history, mailbox K (zero-shot 30.2%, LLM 18.7%)"
+        "fr": "historique, boîte K (zero-shot 30,2 %, LLM 18,2 % avec 16 mails sans réponse comptés comme échecs)",
+        "en": "history, mailbox K (zero-shot 30.2%, LLM 18.2% with 16 unanswered mails counted as failures)"
       }
     },
     {
-      "value": "213 + 564",
+      "value": "173 + 523",
       "label": {
-        "fr": "mails de test, évaluation hors ligne (L : 9 dossiers, K : 35)",
-        "en": "test mails, offline evaluation (L: 9 folders, K: 35)"
+        "fr": "mails classés dans un dossier, évaluation hors ligne (L : 9 dossiers, K : 35)",
+        "en": "mails filed in a folder, offline evaluation (L: 9 folders, K: 35)"
       }
     },
     {
-      "value": "170",
+      "value": "91",
       "label": {
         "fr": "tests backend (pytest)",
         "en": "backend tests (pytest)"
