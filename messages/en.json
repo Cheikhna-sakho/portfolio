@@ -13,7 +13,8 @@
     "language": "Language",
     "switchTo": "Version française",
     "open": "Open menu",
-    "close": "Close menu"
+    "close": "Close menu",
+    "problems": "Problems"
   },
   "hero": {
     "statusLabel": "Status",
@@ -84,5 +85,16 @@
     "title": "Page not found",
     "body": "This page doesn't exist or has moved.",
     "home": "Back to home"
+  },
+  "problems": {
+    "kicker": "Experience",
+    "title": "Problems I can solve",
+    "intro": "Tools change, problems stay.",
+    "caption": "Problems solved, by project",
+    "details": "The detail, problem by problem",
+    "problem": "Problem",
+    "where": "Met in",
+    "decisions": "Key decisions",
+    "limit": "Limit"
   }
 }

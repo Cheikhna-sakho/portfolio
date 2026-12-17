@@ -12,7 +12,7 @@ type Props = {
   alternateHref: string;
 };
 
-const sections = ["projects", "journey", "skills", "about", "contact"] as const;
+const sections = ["projects", "journey", "problems", "skills", "about", "contact"] as const;
 
 export function Header({ locale, dict, alternateHref }: Props) {
   const home = localizedPath(locale);

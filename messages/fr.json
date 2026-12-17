@@ -13,7 +13,8 @@
     "language": "Langue",
     "switchTo": "English version",
     "open": "Ouvrir le menu",
-    "close": "Fermer le menu"
+    "close": "Fermer le menu",
+    "problems": "Problèmes"
   },
   "hero": {
     "statusLabel": "Statut",
@@ -84,5 +85,16 @@
     "title": "Page introuvable",
     "body": "Cette page n'existe pas ou a été déplacée.",
     "home": "Retour à l'accueil"
+  },
+  "problems": {
+    "kicker": "Expérience",
+    "title": "Problèmes que je sais résoudre",
+    "intro": "Les outils changent, les problèmes restent.",
+    "caption": "Problèmes résolus, par projet",
+    "details": "Le détail, problème par problème",
+    "problem": "Problème",
+    "where": "Rencontré dans",
+    "decisions": "Décisions clés",
+    "limit": "Limite"
   }
 }

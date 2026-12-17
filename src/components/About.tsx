@@ -14,7 +14,7 @@ export function About({ locale, dict, profile }: Props) {
   return (
     <section id="about" className={`chapter ${styles.section}`} aria-labelledby="about-title">
       <div className="container">
-        <SectionHeading id="about-title" kicker={dict.about.kicker} title={dict.about.title} index={4} />
+        <SectionHeading id="about-title" kicker={dict.about.kicker} title={dict.about.title} index={5} />
         <div className={styles.layout}>
           {profile.photo && (
             <figure className={styles.photo} data-reveal="">

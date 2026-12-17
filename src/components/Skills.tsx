@@ -10,7 +10,7 @@ type Props = { locale: Locale; dict: Dictionary; groups: SkillGroups };
 export function Skills({ locale, dict, groups }: Props) {
   return (
     <section id="skills" className={`container chapter ${styles.section}`} aria-labelledby="skills-title">
-      <SectionHeading id="skills-title" kicker={dict.skills.kicker} title={dict.skills.title} index={3} />
+      <SectionHeading id="skills-title" kicker={dict.skills.kicker} title={dict.skills.title} index={4} />
       <dl className={styles.manifest}>
         {groups.map((group, i) => (
           <div

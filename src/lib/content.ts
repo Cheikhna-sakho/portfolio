@@ -63,6 +63,22 @@ const stepSchema = z.object({
 // An item is a plain string (tool names) or { fr, en } when it needs translating.
 const skillsSchema = z.array(z.object({ group: text, note: text.optional(), items: z.array(text) }));
 
+// Grid cells are keyed by column id; a problem a project never met has no key.
+const problemsSchema = z.object({
+  /** `project` links the column to its case study, when there is one. */
+  columns: z.array(z.object({ id: z.string(), label: text, project: z.string().optional() })),
+  problems: z.array(
+    z.object({
+      id: z.string(),
+      title: text,
+      problem: text,
+      cells: z.record(z.string(), text),
+      decisions: text,
+      limit: text.optional(),
+    }),
+  ),
+});
+
 const projectSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/),
   order: z.number(),
@@ -115,6 +131,7 @@ export type Profile = z.infer<typeof profileSchema>;
 export type Globe = z.infer<typeof globeSchema>;
 export type Step = z.infer<typeof stepSchema>;
 export type Skills = z.infer<typeof skillsSchema>;
+export type Problems = z.infer<typeof problemsSchema>;
 export type Project = z.infer<typeof projectSchema>;
 
 const root = path.join(process.cwd(), "content");
@@ -131,6 +148,7 @@ function load<T>(schema: z.ZodType<T>, file: string): T {
 export const getProfile = () => load(profileSchema, "profile.json");
 export const getJourney = () => load(z.array(stepSchema), "journey.json");
 export const getSkills = () => load(skillsSchema, "skills.json");
+export const getProblems = () => load(problemsSchema, "problems.json");
 export const getGlobe = () => load(globeSchema, "globe.json");
 
 export function getProjects() {

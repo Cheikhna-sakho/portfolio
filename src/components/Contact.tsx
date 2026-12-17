@@ -28,7 +28,7 @@ export function Contact({ locale, dict, profile }: Props) {
           kicker={dict.contact.kicker}
           title={dict.contact.title}
           intro={dict.contact.intro}
-          index={5}
+          index={6}
         />
         <div className={styles.slip} data-reveal="">
           <a href={`mailto:${profile.email}`} className={`mono ${styles.email}`}>
