@@ -1,82 +1,7 @@
 import type { Dictionary } from "@/i18n/dictionaries";
-import styles from "./WidgetDiagram.module.css";
+import { Diagram, type Layout } from "./Diagram";
 
 type Labels = Dictionary["projects"]["widgetDiagram"];
-type Box = { x: number; y: number; w: number; h: number; title: string; note?: string };
-type Arrow = { n: number; d: string; cx: number; cy: number };
-type Layout = {
-  id: string;
-  className: string;
-  width: number;
-  height: number;
-  zones: { x: number; y: number; w: number; h: number; title: string }[];
-  page: { x: number; y: number; w: number; h: number };
-  boxes: Box[];
-  arrows: Arrow[];
-  noCache: { x: number; y: number; anchor: "start" | "middle" };
-};
-
-function Drawing({ layout, labels }: { layout: Layout; labels: Labels }) {
-  const { id, zones, page, boxes, arrows, noCache } = layout;
-  return (
-    <svg
-      className={`${styles.svg} ${layout.className}`}
-      viewBox={`0 0 ${layout.width} ${layout.height}`}
-      role="img"
-      aria-labelledby={`${id}-title ${id}-desc`}
-    >
-      <title id={`${id}-title`}>{labels.title}</title>
-      <desc id={`${id}-desc`}>{labels.description}</desc>
-      <defs>
-        <marker id={`${id}-head`} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-          <path d="M0 0 10 5 0 10z" className={styles.head} />
-        </marker>
-      </defs>
-
-      {zones.map((zone) => (
-        <g key={zone.title}>
-          <rect x={zone.x} y={zone.y} width={zone.w} height={zone.h} rx="10" className={styles.zone} />
-          <text x={zone.x + 18} y={zone.y + 29} className={styles.zoneTitle}>
-            {zone.title}
-          </text>
-        </g>
-      ))}
-
-      <rect x={page.x} y={page.y} width={page.w} height={page.h} rx="8" className={styles.page} />
-      <text x={page.x + 16} y={page.y + 25} className={styles.boxTitle}>
-        {labels.page}
-      </text>
-
-      {boxes.map((box) => (
-        <g key={box.title}>
-          <rect x={box.x} y={box.y} width={box.w} height={box.h} rx="8" className={styles.box} />
-          <text x={box.x + 16} y={box.y + (box.note ? box.h / 2 - 4 : box.h / 2 + 5)} className={styles.boxTitle}>
-            {box.title}
-          </text>
-          {box.note && (
-            <text x={box.x + 16} y={box.y + box.h / 2 + 17} className={styles.boxNote}>
-              {box.note}
-            </text>
-          )}
-        </g>
-      ))}
-
-      {arrows.map((arrow) => (
-        <g key={arrow.n}>
-          <path d={arrow.d} className={styles.arrow} markerEnd={`url(#${id}-head)`} />
-          <circle cx={arrow.cx} cy={arrow.cy} r="11" className={styles.badge} />
-          <text x={arrow.cx} y={arrow.cy + 4} textAnchor="middle" className={styles.badgeText}>
-            {arrow.n}
-          </text>
-        </g>
-      ))}
-
-      <text x={noCache.x} y={noCache.y} textAnchor={noCache.anchor} className={styles.noCache}>
-        {labels.noCache}
-      </text>
-    </svg>
-  );
-}
 
 /** Generic picture of a server-rendered embedded widget: no client name, address or API path. */
 export function WidgetDiagram({ labels }: { labels: Labels }) {
@@ -87,14 +12,13 @@ export function WidgetDiagram({ labels }: { labels: Labels }) {
 
   const wide: Layout = {
     id: "widget-wide",
-    className: styles.wide,
     width: 960,
     height: 380,
     zones: [
       { x: 1, y: 1, w: 400, h: 378, title: labels.merchant },
       { x: 559, y: 1, w: 400, h: 378, title: labels.service },
     ],
-    page: { x: 21, y: 48, w: 360, h: 312 },
+    frame: { x: 21, y: 48, w: 360, h: 312, title: labels.page },
     boxes: [
       { x: 41, y: 110, w: 320, h: 84, ...script },
       { x: 41, y: 252, w: 320, h: 84, ...widget },
@@ -108,19 +32,18 @@ export function WidgetDiagram({ labels }: { labels: Labels }) {
       { n: 4, d: "M579 170H364", cx: 480, cy: 170 },
       { n: 5, d: "M201 194V249", cx: 201, cy: 221 },
     ],
-    noCache: { x: 480, y: 108, anchor: "middle" },
+    notes: [{ x: 480, y: 108, anchor: "middle", text: labels.noCache }],
   };
 
   const tall: Layout = {
     id: "widget-tall",
-    className: styles.tall,
     width: 360,
     height: 612,
     zones: [
       { x: 1, y: 1, w: 358, h: 298, title: labels.merchant },
       { x: 1, y: 361, w: 358, h: 250, title: labels.service },
     ],
-    page: { x: 13, y: 44, w: 334, h: 242 },
+    frame: { x: 13, y: 44, w: 334, h: 242, title: labels.page },
     boxes: [
       { x: 61, y: 84, w: 272, h: 66, ...widget },
       { x: 61, y: 206, w: 272, h: 66, ...script },
@@ -134,22 +57,18 @@ export function WidgetDiagram({ labels }: { labels: Labels }) {
       { n: 4, d: "M296 404V275", cx: 296, cy: 330 },
       { n: 5, d: "M197 206V153", cx: 197, cy: 179 },
     ],
-    noCache: { x: 18, y: 334, anchor: "start" },
+    notes: [{ x: 18, y: 334, anchor: "start", text: labels.noCache }],
   };
 
   return (
-    <figure className={styles.figure} data-reveal="">
-      <Drawing layout={wide} labels={labels} />
-      <Drawing layout={tall} labels={labels} />
-      <ol className={styles.steps}>
-        {labels.steps.map((step) => (
-          <li key={step}>{step}</li>
-        ))}
-      </ol>
-      <p className={styles.tradeoff}>
-        <span className="mono">{labels.tradeoffLabel}</span> {labels.tradeoff}
-      </p>
-      <figcaption>{labels.caption}</figcaption>
-    </figure>
+    <Diagram
+      title={labels.title}
+      description={labels.description}
+      wide={wide}
+      tall={tall}
+      steps={labels.steps}
+      callouts={[{ label: labels.tradeoffLabel, text: labels.tradeoff }]}
+      caption={labels.caption}
+    />
   );
 }

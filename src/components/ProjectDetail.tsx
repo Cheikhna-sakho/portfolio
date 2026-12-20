@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { Fragment, ViewTransition } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -8,6 +8,7 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import { t, type Project } from "@/lib/content";
 import { Metrics } from "./Metrics";
 import { Stack } from "./Stack";
+import { MissionDiagram } from "./MissionDiagram";
 import { WidgetDiagram } from "./WidgetDiagram";
 import styles from "./ProjectDetail.module.css";
 
@@ -26,6 +27,18 @@ export function ProjectDetail({ locale, dict, project, next }: Props) {
     { label: dict.projects.solution, text: t(project.solution, locale) },
     { label: dict.projects.role, text: t(project.role, locale) },
   ];
+
+  const diagrams: Record<string, { heading: string; figure: ReactNode }> = {
+    ecopassport: {
+      heading: dict.projects.widgetDiagram.heading,
+      figure: <WidgetDiagram labels={dict.projects.widgetDiagram} />,
+    },
+    gpconnect: {
+      heading: dict.projects.missionDiagram.heading,
+      figure: <MissionDiagram labels={dict.projects.missionDiagram} />,
+    },
+  };
+  const diagram = diagrams[project.slug];
 
   return (
     <article>
@@ -80,12 +93,12 @@ export function ProjectDetail({ locale, dict, project, next }: Props) {
                 <p>{part.text}</p>
               </li>
               {/* Right after the solution in reading order; a full-width second row on wide screens. */}
-              {i === 1 && project.slug === "ecopassport" && (
+              {i === 1 && diagram && (
                 <li className={styles.slipFigure} aria-labelledby="how-it-works">
                   <h3 id="how-it-works" className={styles.subtitle} data-reveal="">
-                    {dict.projects.widgetDiagram.heading}
+                    {diagram.heading}
                   </h3>
-                  <WidgetDiagram labels={dict.projects.widgetDiagram} />
+                  {diagram.figure}
                 </li>
               )}
             </Fragment>

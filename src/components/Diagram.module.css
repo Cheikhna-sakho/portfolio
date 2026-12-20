@@ -64,6 +64,10 @@
   stroke-width: 1.5;
 }
 
+.dashed {
+  stroke-dasharray: 5 4;
+}
+
 .head {
   fill: var(--ink);
 }
@@ -122,7 +126,6 @@
   }
   .steps {
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(3, auto);
     grid-auto-flow: column;
     column-gap: 40px;
   }

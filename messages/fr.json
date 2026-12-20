@@ -78,6 +78,56 @@
       "tradeoffLabel": "Arbitrage",
       "tradeoff": "Pas de cache intermédiaire : chaque affichage dépend d'un appel au service, d'où les tests de charge.",
       "caption": "Schéma de principe d'un widget embarqué rendu côté serveur."
+    },
+    "missionDiagram": {
+      "heading": "Cycle d'une mission",
+      "title": "Cycle de vie d'une mission GPConnect",
+      "description": "Une mission passe d'En attente à Acceptée quand une offre est acceptée, à En transit quand le code de ramassage est vérifié, puis à Terminée quand le code de livraison est vérifié. Elle peut être annulée avant le ramassage. Un litige la gèle jusqu'à la décision d'un admin, qui la termine ou l'annule.",
+      "states": [
+        [
+          "En attente",
+          "offre en cours"
+        ],
+        [
+          "Acceptée",
+          "transporteur engagé"
+        ],
+        [
+          "En transit",
+          "colis ramassé"
+        ],
+        [
+          "Terminée",
+          "colis livré"
+        ],
+        [
+          "Annulée",
+          "motif tracé"
+        ],
+        [
+          "En litige",
+          "admin requis"
+        ]
+      ],
+      "steps": [
+        "Une offre est acceptée dans le chat : le transporteur est engagé.",
+        "Ramassage : l'expéditeur génère un code, le transporteur le saisit.",
+        "Livraison : le code part par SMS au destinataire, le transporteur le saisit.",
+        "Litige : ouvert par l'expéditeur ou le transporteur pendant la mission, ou jusqu'à 48 h après la livraison.",
+        "Annulation : le seul changement fait à la main, avec un motif obligatoire après acceptation.",
+        "Seul un admin sort une mission du litige : il la termine ou l'annule."
+      ],
+      "callouts": [
+        {
+          "label": "Règle",
+          "text": "Aucun statut ne se pose à la main, sauf l'annulation : chaque étape exige une preuve."
+        },
+        {
+          "label": "Arbitrage",
+          "text": "Le paiement reste hors plateforme : le code prouve la remise, pas le règlement. Un séquestre est prévu, pas construit."
+        }
+      ],
+      "caption": "Cycle d'une mission. Codes à 6 chiffres, valables 15 minutes, gelés après 5 essais."
     }
   },
   "skills": {

@@ -78,6 +78,56 @@
       "tradeoffLabel": "Trade-off",
       "tradeoff": "No cache in between: every display depends on a call to the service, hence the load tests.",
       "caption": "Schematic of a server-rendered embedded widget."
+    },
+    "missionDiagram": {
+      "heading": "Mission lifecycle",
+      "title": "Lifecycle of a GPConnect mission",
+      "description": "A mission goes from Pending to Accepted when an offer is accepted, to In transit when the pickup code is verified, then to Completed when the delivery code is verified. It can be cancelled before pickup. A dispute freezes it until an admin decides to complete or cancel it.",
+      "states": [
+        [
+          "Pending",
+          "offer in progress"
+        ],
+        [
+          "Accepted",
+          "carrier committed"
+        ],
+        [
+          "In transit",
+          "parcel picked up"
+        ],
+        [
+          "Completed",
+          "parcel delivered"
+        ],
+        [
+          "Cancelled",
+          "reason recorded"
+        ],
+        [
+          "Disputed",
+          "admin required"
+        ]
+      ],
+      "steps": [
+        "An offer is accepted in the chat: the carrier is committed.",
+        "Pickup: the sender generates a code, the carrier types it in.",
+        "Delivery: the code goes to the recipient by SMS, the carrier types it in.",
+        "Dispute: opened by the sender or the carrier during the mission, or up to 48 hours after delivery.",
+        "Cancellation: the only change made by hand, with a mandatory reason once accepted.",
+        "Only an admin takes a mission out of a dispute: completed or cancelled."
+      ],
+      "callouts": [
+        {
+          "label": "Rule",
+          "text": "No status is set by hand, except cancellation: every step requires a proof."
+        },
+        {
+          "label": "Trade-off",
+          "text": "Payment stays off the platform: the code proves the hand-over, not the payment. Escrow is planned, not built."
+        }
+      ],
+      "caption": "Lifecycle of a mission. 6-digit codes, valid for 15 minutes, frozen after 5 attempts."
     }
   },
   "skills": {
