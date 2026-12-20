@@ -89,7 +89,7 @@
   border-top: 1px solid var(--ink);
 }
 
-.slip li {
+.slip > li {
   display: grid;
   gap: 10px;
   padding: 28px 0;
@@ -106,7 +106,7 @@
   color: var(--signal-text);
 }
 
-.slip p {
+.slip > li > p {
   max-width: 68ch;
   font-size: 1.1rem;
 }
@@ -183,10 +183,14 @@
     gap: 40px;
     border-top: 0;
   }
-  .slip li {
+  .slip > li {
     border-top: 1px solid var(--ink);
     border-bottom: 0;
     align-content: start;
+  }
+  .slip .slipFigure {
+    grid-column: 1 / -1;
+    grid-row: 2;
   }
 }
 

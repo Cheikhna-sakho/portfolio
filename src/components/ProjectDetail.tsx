@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { ViewTransition } from "react";
+import { Fragment, ViewTransition } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
@@ -72,24 +72,26 @@ export function ProjectDetail({ locale, dict, project, next }: Props) {
       <section className={`container ${styles.block}`}>
         <ol className={styles.slip}>
           {slip.map((part, i) => (
-            <li key={part.label} data-reveal="" style={delay(i)}>
-              <h2 className={`mono ${styles.slipLabel}`}>
-                <span>{String(i + 1).padStart(2, "0")}</span> {part.label}
-              </h2>
-              <p>{part.text}</p>
-            </li>
+            <Fragment key={part.label}>
+              <li data-reveal="" style={delay(i)}>
+                <h2 className={`mono ${styles.slipLabel}`}>
+                  <span>{String(i + 1).padStart(2, "0")}</span> {part.label}
+                </h2>
+                <p>{part.text}</p>
+              </li>
+              {/* Right after the solution in reading order; a full-width second row on wide screens. */}
+              {i === 1 && project.slug === "ecopassport" && (
+                <li className={styles.slipFigure} aria-labelledby="how-it-works">
+                  <h3 id="how-it-works" className={styles.subtitle} data-reveal="">
+                    {dict.projects.widgetDiagram.heading}
+                  </h3>
+                  <WidgetDiagram labels={dict.projects.widgetDiagram} />
+                </li>
+              )}
+            </Fragment>
           ))}
         </ol>
       </section>
-
-      {project.slug === "ecopassport" && (
-        <section className={`container ${styles.block}`} aria-labelledby="how-it-works">
-          <h2 id="how-it-works" className={styles.subtitle} data-reveal="">
-            {dict.projects.widgetDiagram.heading}
-          </h2>
-          <WidgetDiagram labels={dict.projects.widgetDiagram} />
-        </section>
-      )}
 
       {project.gallery.length > 0 && (
         <section className={`container ${styles.block}`} aria-labelledby="gallery">

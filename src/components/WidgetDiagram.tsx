@@ -102,7 +102,7 @@ export function WidgetDiagram({ labels }: { labels: Labels }) {
       { x: 579, y: 252, w: 360, h: 84, ...database },
     ],
     arrows: [
-      { n: 1, d: "M152 68H331V107", cx: 240, cy: 68 },
+      { n: 1, d: "M331 48V107", cx: 331, cy: 77 },
       { n: 2, d: "M361 134H576", cx: 480, cy: 134 },
       { n: 3, d: "M759 194V249", cx: 759, cy: 221 },
       { n: 4, d: "M579 170H364", cx: 480, cy: 170 },
@@ -128,7 +128,7 @@ export function WidgetDiagram({ labels }: { labels: Labels }) {
       { x: 27, y: 526, w: 306, h: 66, ...database },
     ],
     arrows: [
-      { n: 1, d: "M39 78V239H58", cx: 39, cy: 150 },
+      { n: 1, d: "M13 239H58", cx: 35, cy: 239 },
       { n: 2, d: "M230 272V401", cx: 230, cy: 330 },
       { n: 3, d: "M180 470V523", cx: 180, cy: 496 },
       { n: 4, d: "M296 404V275", cx: 296, cy: 330 },
