@@ -87,6 +87,10 @@
           "decisions": {
             "fr": "Configuration de chaque fournisseur SAML stockée en base, testée avec Okta et Azure. OTP haché et à durée limitée. Sans le droit requis, un rapport sort avec des graphes agrégés.",
             "en": "Each SAML provider's configuration stored in the database, tested with Okta and Azure. OTP hashed and time-limited. Without the right permission, a report comes out with aggregated charts."
+          },
+          "limit": {
+            "fr": "SAML testé avec Okta et Azure seulement : les autres fournisseurs ne sont pas vérifiés.",
+            "en": "SAML tested with Okta and Azure only: other providers are not verified."
           }
         },
         {
@@ -133,6 +137,10 @@
           "decisions": {
             "fr": "Identité vérifiée par Stripe Identity, remise du colis prouvée par un OTP.",
             "en": "Identity checked by Stripe Identity, parcel hand-over proven by an OTP."
+          },
+          "limit": {
+            "fr": "La vérification dépend d'un service tiers, payant à chaque contrôle. Le code de remise passe par le destinataire : s'il est injoignable, la remise attend.",
+            "en": "Verification depends on a third-party service, paid per check. The hand-over code goes through the recipient: if they cannot be reached, the hand-over waits."
           }
         }
       ]
@@ -252,17 +260,17 @@
           },
           "cells": {
             "ecopassport": {
-              "fr": "JMeter : 0 erreur, p95 1,29 s",
-              "en": "JMeter: 0 errors, p95 1.29 s"
+              "fr": "JMeter : 52 509 requêtes, 0 erreur",
+              "en": "JMeter: 52,509 requests, 0 errors"
             }
           },
           "decisions": {
-            "fr": "JMeter à chaque évolution, cible fixée par le client. Campagne de novembre 2025 : 52 509 requêtes, 0 erreur, p95 1,29 s (100 utilisateurs, 10 min). Redis envisagé puis abandonné : Azure et un singleton côté client ont suffi.",
-            "en": "JMeter on every change, target set by the client. November 2025 campaign: 52,509 requests, 0 errors, p95 1.29 s (100 users, 10 min). Redis considered then dropped: Azure and a client-side singleton were enough."
+            "fr": "JMeter à chaque évolution ; recette fixée par le client : tenir la charge sans erreur. Novembre 2025 : 52 509 requêtes, 0 erreur, temps moyen 951 ms (100 utilisateurs, 10 min, pause de 100 à 400 ms entre les requêtes). Pic de janvier 2024 : 383 046 requêtes, 0 erreur, à 200 utilisateurs sans pause ni appel au script (environ 640 req/s). Cache Redis testé en réserve, puis écarté : un service de plus, que la recette n'exigeait pas.",
+            "en": "JMeter on every change; acceptance criterion set by the client: hold the load with no errors. November 2025: 52,509 requests, 0 errors, 951 ms average (100 users, 10 min, 100 to 400 ms pause between requests). January 2024 peak: 383,046 requests, 0 errors, at 200 users with no pause and no call to the script (about 640 req/s). Redis cache tested as a fallback, then set aside: one more service, which the acceptance criterion did not require."
           },
           "limit": {
-            "fr": "Latence moyenne de 951 ms sur cette campagne, sans cache.",
-            "en": "Average latency of 951 ms in that campaign, with no cache."
+            "fr": "Un test de mai 2024 a échoué à cause de l'injecteur (ports épuisés sous Windows), pas du serveur : un test de charge se vérifie aussi.",
+            "en": "A May 2024 test failed because of the load injector (ports exhausted on Windows), not the server: a load test needs checking too."
           }
         }
       ]
@@ -297,6 +305,10 @@
           "decisions": {
             "fr": "Script vanilla sans dépendance, rendu côté serveur. La charte officielle d'août 2025 a été déployée chez tous les clients sans qu'aucun ne modifie son site.",
             "en": "Dependency-free vanilla script, rendered server-side. The official August 2025 guidelines reached every client without any of them changing their site."
+          },
+          "limit": {
+            "fr": "Rendu côté serveur : chaque affichage dépend d'un appel au service, d'où les tests de charge.",
+            "en": "Server-side rendering: every display depends on a call to the service, hence the load tests."
           }
         },
         {
@@ -318,6 +330,10 @@
           "decisions": {
             "fr": "Aucun mail privé envoyé à un service externe : les évaluations publiées (Jev, embeddings Mistral, LLM) portent uniquement sur le corpus public Enron.",
             "en": "No private mail sent to an external service: the published evaluations (Jev, Mistral embeddings, LLM) only use the public Enron corpus."
+          },
+          "limit": {
+            "fr": "Rester en local a un coût : les modèles d'embeddings locaux testés trouvent le bon dossier pour 67 à 68 % des mails de la boîte L, contre 80,9 % avec l'API Mistral.",
+            "en": "Staying local has a cost: the local embedding models tested find the right folder for 67 to 68% of the mails of mailbox L, against 80.9% with the Mistral API."
           }
         }
       ]
@@ -356,6 +372,10 @@
           "decisions": {
             "fr": "GPConnect : 455 tests, dont 341 unitaires, 90 e2e et 24 parcours Playwright. Tri de mails : 91 tests backend.",
             "en": "GPConnect: 455 tests, including 341 unit, 90 e2e and 24 Playwright journeys. Mail Sorter: 91 backend tests."
+          },
+          "limit": {
+            "fr": "GPConnect : pas de tests unitaires côté client, et les parcours Playwright ne tournent que sur Chromium. Tri de mails : pas encore de CI.",
+            "en": "GPConnect: no unit tests on the client side, and the Playwright journeys only run on Chromium. Mail Sorter: no CI yet."
           }
         },
         {

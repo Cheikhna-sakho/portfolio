@@ -35,6 +35,10 @@
       "en": "JMeter campaign before every release, with 100 virtual users."
     },
     {
+      "fr": "Pic mesuré en janvier 2024 : 383 046 requêtes sans erreur à 200 utilisateurs, sans pause ni appel au script.",
+      "en": "Peak measured in January 2024: 383,046 requests with no errors at 200 users, with no pause and no call to the script."
+    },
+    {
       "fr": "En production chez de grands e-commerçants (noms sous NDA).",
       "en": "Live at major e-commerce retailers (names under NDA)."
     }
@@ -46,8 +50,8 @@
         "en": "52,509"
       },
       "label": {
-        "fr": "requêtes (novembre 2025, 100 utilisateurs, 10 min)",
-        "en": "requests (November 2025, 100 users, 10 min)"
+        "fr": "requêtes (novembre 2025, 100 utilisateurs, 10 min, pause de 100 à 400 ms)",
+        "en": "requests (November 2025, 100 users, 10 min, 100 to 400 ms pause)"
       }
     },
     {
@@ -58,13 +62,10 @@
       }
     },
     {
-      "value": {
-        "fr": "1,29 s",
-        "en": "1.29 s"
-      },
+      "value": "951 ms",
       "label": {
-        "fr": "latence p95",
-        "en": "p95 latency"
+        "fr": "temps de réponse moyen sur cette campagne",
+        "en": "average response time in that campaign"
       }
     },
     {
