@@ -115,7 +115,7 @@
         "Delivery: the code goes to the recipient by SMS, the carrier types it in.",
         "Dispute: opened by the sender or the carrier during the mission, or up to 48 hours after delivery.",
         "Cancellation: the only change made by hand, with a mandatory reason once accepted.",
-        "Only an admin takes a mission out of a dispute: completed or cancelled."
+        "Only an admin takes a mission out of a dispute: completed (6a) or cancelled (6b)."
       ],
       "callouts": [
         {

@@ -115,7 +115,7 @@
         "Livraison : le code part par SMS au destinataire, le transporteur le saisit.",
         "Litige : ouvert par l'expéditeur ou le transporteur pendant la mission, ou jusqu'à 48 h après la livraison.",
         "Annulation : le seul changement fait à la main, avec un motif obligatoire après acceptation.",
-        "Seul un admin sort une mission du litige : il la termine ou l'annule."
+        "Seul un admin sort une mission du litige : il la termine (6a) ou l'annule (6b)."
       ],
       "callouts": [
         {

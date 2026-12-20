@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 import styles from "./Diagram.module.css";
 
 export type Box = { x: number; y: number; w: number; h: number; title: string; note?: string };
-/** `n` draws a numbered badge at (cx, cy); `head: false` leaves a plain line that joins another arrow. */
-export type Arrow = { d: string; n?: number; cx?: number; cy?: number; head?: boolean; dashed?: boolean };
+/** `label` draws a badge at (cx, cy); `head: false` leaves a plain line that joins another arrow. */
+export type Arrow = { d: string; label?: string; cx?: number; cy?: number; head?: boolean; dashed?: boolean };
 export type Layout = {
   id: string;
   width: number;
@@ -71,11 +71,11 @@ function Drawing({ layout, className, title, description }: { layout: Layout; cl
             className={arrow.dashed ? `${styles.arrow} ${styles.dashed}` : styles.arrow}
             markerEnd={arrow.head === false ? undefined : `url(#${id}-head)`}
           />
-          {arrow.n !== undefined && (
+          {arrow.label !== undefined && (
             <>
               <circle cx={arrow.cx} cy={arrow.cy} r="11" className={styles.badge} />
               <text x={arrow.cx} y={(arrow.cy ?? 0) + 4} textAnchor="middle" className={styles.badgeText}>
-                {arrow.n}
+                {arrow.label}
               </text>
             </>
           )}
