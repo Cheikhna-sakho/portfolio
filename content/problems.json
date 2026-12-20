@@ -303,8 +303,8 @@
             }
           },
           "decisions": {
-            "fr": "Script vanilla sans dépendance, rendu côté serveur. La charte officielle d'août 2025 a été déployée chez tous les clients sans qu'aucun ne modifie son site.",
-            "en": "Dependency-free vanilla script, rendered server-side. The official August 2025 guidelines reached every client without any of them changing their site."
+            "fr": "Script vanilla sans dépendance, rendu côté serveur. La fenêtre de détail n'est construite qu'une fois, au premier clic (singleton). La charte officielle d'août 2025 a été déployée chez tous les clients sans qu'aucun ne modifie son site.",
+            "en": "Dependency-free vanilla script, rendered server-side. The detail window is built only once, on the first click (singleton). The official August 2025 guidelines reached every client without any of them changing their site."
           },
           "limit": {
             "fr": "Rendu côté serveur : chaque affichage dépend d'un appel au service, d'où les tests de charge.",
