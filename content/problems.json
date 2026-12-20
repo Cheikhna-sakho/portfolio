@@ -260,8 +260,8 @@
           },
           "cells": {
             "ecopassport": {
-              "fr": "JMeter : 52 509 requêtes, 0 erreur",
-              "en": "JMeter: 52,509 requests, 0 errors"
+              "fr": "JMeter : 0 erreur sous charge",
+              "en": "JMeter: 0 errors under load"
             }
           },
           "decisions": {
