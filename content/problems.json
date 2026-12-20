@@ -252,17 +252,17 @@
           },
           "cells": {
             "ecopassport": {
-              "fr": "Deux campagnes JMeter, jusqu'à ~700 req/s",
-              "en": "Two JMeter campaigns, up to ~700 req/s"
+              "fr": "JMeter : 0 erreur, p95 1,29 s",
+              "en": "JMeter: 0 errors, p95 1.29 s"
             }
           },
           "decisions": {
-            "fr": "JMeter à chaque évolution, cible fixée par le client. Deux campagnes : 52 509 requêtes, 0 erreur, p95 1,29 s (100 utilisateurs, 10 min) et 140 139 requêtes à ~700 req/s (200 utilisateurs). Redis envisagé puis abandonné : Azure et un singleton côté client ont suffi.",
-            "en": "JMeter on every change, target set by the client. Two campaigns: 52,509 requests, 0 errors, p95 1.29 s (100 users, 10 min) and 140,139 requests at ~700 req/s (200 users). Redis considered then dropped: Azure and a client-side singleton were enough."
+            "fr": "JMeter à chaque évolution, cible fixée par le client. Campagne de novembre 2025 : 52 509 requêtes, 0 erreur, p95 1,29 s (100 utilisateurs, 10 min). Redis envisagé puis abandonné : Azure et un singleton côté client ont suffi.",
+            "en": "JMeter on every change, target set by the client. November 2025 campaign: 52,509 requests, 0 errors, p95 1.29 s (100 users, 10 min). Redis considered then dropped: Azure and a client-side singleton were enough."
           },
           "limit": {
-            "fr": "Latence moyenne de 951 ms, sans cache (campagne de novembre 2025, 100 utilisateurs).",
-            "en": "Average latency of 951 ms, with no cache (November 2025 campaign, 100 users)."
+            "fr": "Latence moyenne de 951 ms sur cette campagne, sans cache.",
+            "en": "Average latency of 951 ms in that campaign, with no cache."
           }
         }
       ]

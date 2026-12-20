@@ -70,8 +70,8 @@
         "en": "Owned the Ecopassport widget end to end: multi-tenant server, React SSR, 16 KB client script, CI and Azure deployment."
       },
       {
-        "fr": "J'ai fait passer un test de charge JMeter à chaque release, avec métriques transmises aux clients. Deux campagnes : 52 509 requêtes, 0 erreur (100 utilisateurs, 10 min) et 140 139 requêtes à ~700 req/s (200 utilisateurs).",
-        "en": "Load-tested every release with JMeter and shared the metrics with clients. Two campaigns: 52,509 requests, 0 errors (100 users, 10 min) and 140,139 requests at ~700 req/s (200 users)."
+        "fr": "J'ai fait passer un test de charge JMeter à chaque release, avec métriques transmises aux clients (novembre 2025, 100 utilisateurs : 0 erreur, p95 à 1,29 s).",
+        "en": "Load-tested every release with JMeter and shared the metrics with clients (November 2025, 100 users: 0 errors, p95 1.29 s)."
       },
       {
         "fr": "J'ai construit le générateur de rapports ACV bilingue et la suite de non-régression du moteur de calcul.",

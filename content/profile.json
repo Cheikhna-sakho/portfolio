@@ -50,8 +50,8 @@
         "en": "52,509"
       },
       "label": {
-        "fr": "requêtes, 0 erreur (100 utilisateurs, 10 min) ; autre campagne : 140 139 requêtes à ~700 req/s (200 utilisateurs)",
-        "en": "requests, 0 errors (100 users, 10 min); another campaign: 140,139 requests at ~700 req/s (200 users)"
+        "fr": "requêtes, 0 erreur (test de charge : 100 utilisateurs, 10 min)",
+        "en": "requests, 0 errors (load test: 100 users, 10 min)"
       }
     },
     {
