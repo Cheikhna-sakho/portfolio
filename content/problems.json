@@ -89,8 +89,8 @@
             "en": "Each SAML provider's configuration stored in the database, tested with Okta and Azure. OTP hashed and time-limited. Without the right permission, a report comes out with aggregated charts."
           },
           "limit": {
-            "fr": "GPConnect : les jetons JWT ne sont pas révocables côté serveur. Une session volée reste valable jusqu'à l'expiration du jeton de rafraîchissement (7 jours).",
-            "en": "GPConnect: JWT tokens cannot be revoked server-side. A stolen session stays valid until the refresh token expires (7 days)."
+            "fr": "Plateforme Holis : pas de test automatisé du parcours SSO, chaque fournisseur se valide à la main. GPConnect : les jetons JWT ne sont pas révocables côté serveur. Une session volée reste valable jusqu'à l'expiration du jeton de rafraîchissement (7 jours).",
+            "en": "Holis platform: no automated test of the SSO journey, each provider is validated by hand. GPConnect: JWT tokens cannot be revoked server-side. A stolen session stays valid until the refresh token expires (7 days)."
           }
         },
         {
