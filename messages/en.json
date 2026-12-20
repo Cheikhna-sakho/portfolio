@@ -52,7 +52,33 @@
     "next": "Next project",
     "gallery": "Screens",
     "mockup": "Design · sample data",
-    "openImage": "Open full size"
+    "openImage": "Open full size",
+    "widgetDiagram": {
+      "heading": "How it works",
+      "title": "How a server-rendered embedded widget works",
+      "description": "On the left, the merchant site: the product page loads a client script, which requests the widget from the service. On the right, the Ecopassport service: the rendering server reads the database, then returns the HTML already rendered, which the script inserts into the page.",
+      "merchant": "Merchant site",
+      "page": "Product page",
+      "script": "Client script",
+      "scriptNote": "~16 KB, dependency-free",
+      "widget": "Inserted widget",
+      "widgetNote": "prefixed styles",
+      "service": "Ecopassport service",
+      "server": "Rendering server",
+      "serverNote": "multi-tenant, React SSR",
+      "database": "Database",
+      "noCache": "no cache",
+      "steps": [
+        "The page loads the script.",
+        "The script requests the product's widget.",
+        "The server reads the client and product data.",
+        "The server returns the HTML already rendered.",
+        "The script inserts the widget into the page."
+      ],
+      "tradeoffLabel": "Trade-off",
+      "tradeoff": "No cache in between: every display depends on a call to the service, hence the load tests.",
+      "caption": "Schematic of a server-rendered embedded widget."
+    }
   },
   "skills": {
     "kicker": "Tech stack",

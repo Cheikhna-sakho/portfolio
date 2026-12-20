@@ -8,6 +8,7 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import { t, type Project } from "@/lib/content";
 import { Metrics } from "./Metrics";
 import { Stack } from "./Stack";
+import { WidgetDiagram } from "./WidgetDiagram";
 import styles from "./ProjectDetail.module.css";
 
 type Props = { locale: Locale; dict: Dictionary; project: Project; next: Project };
@@ -80,6 +81,15 @@ export function ProjectDetail({ locale, dict, project, next }: Props) {
           ))}
         </ol>
       </section>
+
+      {project.slug === "ecopassport" && (
+        <section className={`container ${styles.block}`} aria-labelledby="how-it-works">
+          <h2 id="how-it-works" className={styles.subtitle} data-reveal="">
+            {dict.projects.widgetDiagram.heading}
+          </h2>
+          <WidgetDiagram labels={dict.projects.widgetDiagram} />
+        </section>
+      )}
 
       {project.gallery.length > 0 && (
         <section className={`container ${styles.block}`} aria-labelledby="gallery">

@@ -1,0 +1,127 @@
+.figure {
+  display: grid;
+  gap: 20px;
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+}
+
+.wide {
+  display: none;
+}
+
+.tall {
+  max-width: 420px;
+}
+
+.zone {
+  fill: var(--card);
+  stroke: var(--line);
+}
+
+.page {
+  fill: var(--paper);
+  stroke: var(--line);
+}
+
+.box {
+  fill: var(--card);
+  stroke: var(--ink);
+}
+
+.zoneTitle {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  fill: var(--signal-text);
+}
+
+.boxTitle {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  fill: var(--ink);
+}
+
+.boxNote,
+.noCache {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  fill: var(--muted);
+}
+
+.noCache {
+  fill: var(--signal-text);
+}
+
+.arrow {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+
+.head {
+  fill: var(--ink);
+}
+
+.badge {
+  fill: var(--ink);
+}
+
+.badgeText {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  fill: var(--paper);
+}
+
+.steps {
+  display: grid;
+  gap: 8px;
+  padding-left: 2.2em;
+  color: var(--muted);
+}
+
+.steps li::marker {
+  font-family: var(--font-mono);
+  color: var(--ink);
+}
+
+.tradeoff {
+  max-width: 68ch;
+  padding: 14px 18px;
+  border-left: 3px solid var(--signal);
+  background: var(--card);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.tradeoff span {
+  margin-right: 8px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--signal-text);
+}
+
+.figure figcaption {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+@media (min-width: 820px) {
+  .wide {
+    display: block;
+  }
+  .tall {
+    display: none;
+  }
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, auto);
+    grid-auto-flow: column;
+    column-gap: 40px;
+  }
+}

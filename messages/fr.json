@@ -52,7 +52,33 @@
     "next": "Projet suivant",
     "gallery": "Écrans",
     "mockup": "Design · données d'exemple",
-    "openImage": "Ouvrir en grand"
+    "openImage": "Ouvrir en grand",
+    "widgetDiagram": {
+      "heading": "Fonctionnement",
+      "title": "Fonctionnement d'un widget embarqué rendu côté serveur",
+      "description": "À gauche, le site du marchand : la page produit charge un script client, qui demande le widget au service. À droite, le service Ecopassport : le serveur de rendu lit la base de données, puis renvoie le HTML déjà rendu, que le script insère dans la page.",
+      "merchant": "Site du marchand",
+      "page": "Page produit",
+      "script": "Script client",
+      "scriptNote": "~16 Ko, sans dépendance",
+      "widget": "Widget inséré",
+      "widgetNote": "styles préfixés",
+      "service": "Service Ecopassport",
+      "server": "Serveur de rendu",
+      "serverNote": "multi-clients, React SSR",
+      "database": "Base de données",
+      "noCache": "sans cache",
+      "steps": [
+        "La page charge le script.",
+        "Le script demande le widget du produit.",
+        "Le serveur lit les données du client et du produit.",
+        "Le serveur renvoie le HTML déjà rendu.",
+        "Le script insère le widget dans la page."
+      ],
+      "tradeoffLabel": "Arbitrage",
+      "tradeoff": "Pas de cache intermédiaire : chaque affichage dépend d'un appel au service, d'où les tests de charge.",
+      "caption": "Schéma de principe d'un widget embarqué rendu côté serveur."
+    }
   },
   "skills": {
     "kicker": "Stack technique",
