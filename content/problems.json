@@ -144,8 +144,8 @@
         "en": "Delivery"
       },
       "intro": {
-        "fr": "Faire passer le code du dépôt à la production.",
-        "en": "Getting code from the repository to production."
+        "fr": "Changer un système en service sans le casser.",
+        "en": "Changing a live system without breaking it."
       },
       "problems": [
         {
@@ -274,8 +274,8 @@
         "en": "Isolation"
       },
       "intro": {
-        "fr": "Qui peut atteindre qui.",
-        "en": "Who can reach whom."
+        "fr": "Garder le code et les données dans leur périmètre.",
+        "en": "Keeping code and data inside their boundaries."
       },
       "problems": [
         {
